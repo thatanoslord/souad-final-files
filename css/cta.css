@@ -1,0 +1,75 @@
+
+  .lw-cta {
+    --lw-brown: #5a3a1e;
+    --lw-ink: #111;
+    /* REPLACE with your WordPress media library URL */
+    --lw-cta-img: url("https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    /* darkness of the layer over the image (0 = none, 1 = solid): keeps the white text readable */
+    --lw-cta-shade: rgba(30, 18, 8, .62);
+
+    box-sizing: border-box;
+    width: 100%;
+    background: #fff;
+    font-family: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
+    padding: 0 5vw 140px;
+  }
+  .lw-cta *, .lw-cta *::before, .lw-cta *::after { box-sizing: border-box; }
+
+  .lw-cta__box {
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 130px 6vw;
+    background:
+      linear-gradient(var(--lw-cta-shade), var(--lw-cta-shade)),
+      var(--lw-cta-img) center / cover no-repeat,
+      var(--lw-brown);
+    color: #fff;
+    text-align: center;
+  }
+  .lw-cta__title {
+    margin: 0 auto;
+    max-width: 20em;
+    color: #fff;
+    font-size: clamp(36px, 4.4vw, 64px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+  .lw-cta__text {
+    margin: 28px auto 0;
+    max-width: 32em;
+    font-size: 20px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, .8);
+  }
+  .lw-cta a.lw-cta__btn,
+  .lw-cta a.lw-cta__btn:visited {
+    display: inline-block;
+    margin-top: 48px;
+    padding: 20px 40px;
+    background: #fff;
+    border: 1px solid #fff;
+    color: var(--lw-ink);
+    font-size: 18px;
+    line-height: 1;
+    text-decoration: none;
+    transition: background .2s ease, color .2s ease;
+  }
+  .lw-cta a.lw-cta__btn:hover,
+  .lw-cta a.lw-cta__btn:focus-visible {
+    background: transparent;
+    color: #fff;
+    text-decoration: none;
+  }
+  .lw-cta a.lw-cta__btn:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .lw-cta a.lw-cta__btn { transition: none; }
+  }
+  @media (max-width: 800px) {
+    .lw-cta { padding: 0 24px 70px; }
+    .lw-cta__box { padding: 70px 24px; }
+    .lw-cta__title { font-size: 34px; }
+    .lw-cta__text { font-size: 17px; }
+    .lw-cta a.lw-cta__btn { margin-top: 32px; padding: 17px 30px; font-size: 16px; }
+  }

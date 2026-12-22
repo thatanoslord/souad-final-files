@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>À propos</title>
+    <link rel="stylesheet" href="css/navbar.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/faq.css" />
+    <link rel="stylesheet" href="css/cta.css" />
+    <link rel="stylesheet" href="css/language-switcher.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+   <header class="nav" id="nav">
+      <div class="nav__bar">
+        <div class="nav__top">
+          <a href="/" class="nav__logo">
+            <img class="nav__logo-img" src="assets/logo/benrahi-souad-logo-white.svg" alt="Souad Benrahi Logo" loading="lazy" />
+            
+          </a>
+
+          <nav class="nav__links" aria-label="Main">
+            <a href="/">Accueil</a>
+            <a href="about.html">À propos</a>
+
+            <div class="nav__dropdown" id="services">
+              <button
+                type="button"
+                class="nav__services-link"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Services
+                <svg
+                  class="chev"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <div class="nav__menu">
+                <div class="nav__menu-inner">
+                  <a href="droit_de_la_famille.html">Droit de la famille</a>
+                  <a href="droit_social.html">Droit social</a>
+                  <a href="droit_civil.html">Droit civil</a>
+                  <a href="Contentieux_administratif.html">Contentieux administratif</a>
+                  <a href="les_affaires_correctionnelles.html">les affaires correctionelles</a>
+                  <a href="droit_commercial.html">Droit commercial</a>
+                </div>
+              </div>
+            </div>
+
+            
+            <a href="contact.html">Contactez-nous</a>
+          </nav>
+
+          <div class="nav__actions">
+            <div class="lang" id="lang">
+              <button type="button" class="lang__trigger" aria-expanded="false"
+                      aria-controls="langMenu" aria-label="Choisir la langue">
+                <span class="lang__current">FR</span>
+                <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              <ul class="lang__menu" id="langMenu" hidden>
+                <li><a href="/" lang="fr" hreflang="fr" data-lang="fr">Français</a></li>
+                <li><a href="/en/" lang="en" hreflang="en" data-lang="en">English</a></li>
+                <li><a href="/ar/" lang="ar" hreflang="ar" data-lang="ar" dir="rtl">العربية</a></li>
+                
+              </ul>
+            </div>
+          
+            <a
+  href="https://wa.me/212648851604"
+  class="nav__cta"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Nous contacter sur WhatsApp"
+>
+  Discutons
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17 17 7M8 7h9v9" />
+  </svg>
+</a>
+          
+            <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="nav__mobile" id="mobileMenu">
+          <a href="/">Acceuil</a>
+          <a href="about.html">À propos</a>
+          <div class="m-services">
+            <button
+              class="m-services__btn"
+              id="mServicesBtn"
+              aria-expanded="false"
+            >
+              Services
+              <svg
+                class="chev"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </button>
+            <div class="m-services__list">
+              <div>
+                <a href="droit_de_la_famille.html">Droit de la famille</a>
+                  <a href="droit_social.html">Droit social</a>
+                  <a href="droit_civil.html">Droit civil</a>
+                  <a href="Contentieux_administratif.html">Contentieux administratif</a>
+                  <a href="les_affaires_correctionnelles.html">les affaires correctionelles</a>
+                  <a href="droit_commercial.html">Droit commercial</a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html">Contactez-nous</a>
+
+        </div>
+      </div>
+    </header>
+
+    <!-- hero -->
+    <section class="about-hero">
+      <div class="about-hero__box">
+        <i class="about-hero__dot" aria-hidden="true"></i>
+        <h1><span data-w="360">About agency</span></h1>
+        <p>
+          <span data-w="364">Over the years, our commitment to excellence</span>
+          <span data-w="349">and passion for clients has been recognized.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- stats -->
+
+
+<section class="cabinet-intro">
+    <div class="cabinet-intro__container">
+
+        <!-- Image -->
+        <div class="cabinet-intro__image-wrapper">
+            <div class="cabinet-intro__image-decoration"></div>
+
+            <img
+              src="assets/image/cabinet-detail.webp"
+                alt="Balance de justice dans un cabinet juridique"
+                class="cabinet-intro__image"
+            >
+        </div>
+
+        <!-- Content -->
+        <div class="cabinet-intro__content">
+
+            <div class="cabinet-intro__eyebrow">
+                <span>LE CABINET</span>
+                <span class="cabinet-intro__line"></span>
+            </div>
+
+            <h2 class="cabinet-intro__title">
+                Une avocate à votre écoute,
+                <br class="desktop-break">
+                à chaque étape de votre parcours.
+            </h2>
+
+            <p class="cabinet-intro__description">
+                Au cabinet de Maître Souad Benrahi, avocate inscrite au Barreau d’Agadir, chaque dossier est traité avec rigueur, discrétion et attention. Nous mettons notre expertise au service de vos droits et vous accompagnons avec une approche humaine, claire et personnalisée.
+
+Notre priorité est de vous écouter, de comprendre votre situation et de défendre vos intérêts avec détermination. Que votre affaire concerne la famille, le travail, l’immobilier ou les affaires commerciales, vous bénéficiez d’un accompagnement transparent et adapté à vos besoins.
+
+Parce que chaque situation est unique, nous prenons le temps de vous expliquer les étapes, les options et les délais, afin que vous puissiez avancer en toute confiance.
+            </p>
+
+            <a href="/a-propos" class="cabinet-intro__button">
+                <span>En savoir plus</span>
+                <span class="cabinet-intro__arrow">→</span>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- nos valeurs -->
+
+
+<!-- =====================================
+     NOS VALEURS SECTION
+===================================== -->
+
+<section class="values-section">
+
+    <div class="values-container">
+
+        <!-- Section Heading -->
+        <div class="values-header">
+
+            <div class="values-eyebrow">
+                <span class="values-line"></span>
+                <span>NOS VALEURS</span>
+                <span class="values-line"></span>
+            </div>
+
+            <h2 class="values-title">
+                Des valeurs au cœur de notre engagement
+            </h2>
+
+        </div>
+
+        <!-- Values Grid -->
+        <div class="values-grid">
+
+            <!-- Value 1: Écoute -->
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <svg viewBox="0 0 48 48"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M5 19l8-7 8 3 6-3 16 12-5 7-7-3-6 5-6-2-7-6-7-6z"/>
+                        <path d="M13 12l7 7"/>
+                        <path d="M21 15l9 9"/>
+                        <path d="M17 23l8 8"/>
+                        <path d="M11 27l6 6"/>
+                        <path d="M27 12l-5 6"/>
+                        <path d="M35 19l-5 5"/>
+                    </svg>
+                </div>
+
+                <h3 class="value-name">Écoute</h3>
+
+                <p class="value-description">
+                    Comprendre vos besoins<br>
+                    avec attention
+                </p>
+
+            </div>
+
+            <!-- Value 2: Engagement -->
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <svg viewBox="0 0 48 48"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M24 4L39 10V21C39 31 33 39 24 44C15 39 9 31 9 21V10L24 4Z"/>
+                        <path d="M17 23l5 5 10-11"/>
+                    </svg>
+                </div>
+
+                <h3 class="value-name">Engagement</h3>
+
+                <p class="value-description">
+                    Défendre vos droits<br>
+                    avec détermination
+                </p>
+
+            </div>
+
+            <!-- Value 3: Professionnalisme -->
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <svg viewBox="0 0 48 48"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <path d="M6 16h36L24 6 6 16Z"/>
+                        <path d="M9 40h30"/>
+                        <path d="M12 18v19"/>
+                        <path d="M20 18v19"/>
+                        <path d="M28 18v19"/>
+                        <path d="M36 18v19"/>
+                        <path d="M8 37h32"/>
+                        <path d="M5 42h38"/>
+                    </svg>
+                </div>
+
+                <h3 class="value-name">Professionnalisme</h3>
+
+                <p class="value-description">
+                    Vous offrir un accompagnement<br>
+                    de qualité
+                </p>
+
+            </div>
+
+            <!-- Value 4: Confiance -->
+            <div class="value-card">
+
+                <div class="value-icon">
+                    <svg viewBox="0 0 48 48"
+                         fill="none"
+                         stroke="currentColor"
+                         stroke-width="1.6"
+                         stroke-linecap="round"
+                         stroke-linejoin="round">
+
+                        <circle cx="24" cy="13" r="7"/>
+                        <circle cx="10" cy="19" r="5"/>
+                        <circle cx="38" cy="19" r="5"/>
+
+                        <path d="M10 42v-4c0-7 5-12 14-12s14 5 14 12v4"/>
+                        <path d="M2 39v-4c0-5 3-9 8-10"/>
+                        <path d="M46 39v-4c0-5-3-9-8-10"/>
+                    </svg>
+                </div>
+
+                <h3 class="value-name">Confiance</h3>
+
+                <p class="value-description">
+                    Construire une relation durable<br>
+                    basée sur la transparence
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     NOTRE EXPERTISE SECTION
+========================================= -->
+
+<section class="expertise-section">
+
+    <div class="expertise-container">
+
+        <!-- LEFT CONTENT -->
+        <div class="expertise-content">
+
+            <div class="expertise-eyebrow">
+                <span>NOTRE EXPERTISE</span>
+                <span class="expertise-line"></span>
+            </div>
+
+            <h2 class="expertise-title">
+                Une expertise juridique
+                dans plusieurs domaines
+            </h2>
+
+            <p class="expertise-description">
+                Nous vous accompagnons dans une large gamme de domaines
+                du droit, avec une expertise reconnue et une parfaite
+                connaissance du cadre juridique marocain.
+            </p>
+
+            <!-- <a href="/domaines" class="expertise-button">
+                <span>Découvrir nos domaines</span>
+                <span class="expertise-arrow">→</span>
+            </a> -->
+
+        </div>
+
+
+        <!-- RIGHT: LEGAL DOMAINS -->
+        <div class="expertise-grid">
+
+            <!-- 01 - Droit de la famille -->
+            <a href="droit_de_la_famille.html"
+               class="expertise-card">
+
+                <div class="expertise-card-icon">
+                    <svg viewBox="0 0 48 48" fill="none"
+                         stroke="currentColor" stroke-width="1.6"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="17" cy="10" r="5"/>
+                        <circle cx="31" cy="10" r="5"/>
+                        <path d="M8 37v-7c0-7 4-11 9-11s9 4 9 11v7"/>
+                        <path d="M22 24c2-3 5-5 9-5 5 0 9 4 9 11v7"/>
+                    </svg>
+                </div>
+
+                <h3>Droit de la famille</h3>
+
+            </a>
+
+
+            <!-- 02 - Droit social -->
+            <a href="droit_social.html"
+               class="expertise-card">
+
+                <div class="expertise-card-icon">
+                    <svg viewBox="0 0 48 48" fill="none"
+                         stroke="currentColor" stroke-width="1.6"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="24" cy="11" r="6"/>
+                        <path d="M12 39v-5c0-7 5-12 12-12s12 5 12 12v5"/>
+                        <path d="M5 18v-5"/>
+                        <path d="M43 18v-5"/>
+                        <path d="M5 23c0-3 2-5 5-5"/>
+                        <path d="M43 23c0-3-2-5-5-5"/>
+                    </svg>
+                </div>
+
+                <h3>Droit social</h3>
+
+            </a>
+
+
+            <!-- 03 - Droit civil -->
+            <a href="droit_civil.html"
+               class="expertise-card">
+
+                <div class="expertise-card-icon">
+                    <svg viewBox="0 0 48 48" fill="none"
+                         stroke="currentColor" stroke-width="1.6"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M24 5L7 14h34L24 5Z"/>
+                        <path d="M10 18h28"/>
+                        <path d="M13 18v18"/>
+                        <path d="M21 18v18"/>
+                        <path d="M27 18v18"/>
+                        <path d="M35 18v18"/>
+                        <path d="M8 39h32"/>
+                        <path d="M5 43h38"/>
+                    </svg>
+                </div>
+
+                <h3>Droit civil</h3>
+
+            </a>
+
+
+            <!-- 04 - Contentieux administratif -->
+            <a href="contentieux_administratif.html"
+               class="expertise-card">
+
+                <div class="expertise-card-icon">
+                    <svg viewBox="0 0 48 48" fill="none"
+                         stroke="currentColor" stroke-width="1.6"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M24 5L5 15h38L24 5Z"/>
+                        <path d="M9 19h30"/>
+                        <path d="M12 19v17"/>
+                        <path d="M20 19v17"/>
+                        <path d="M28 19v17"/>
+                        <path d="M36 19v17"/>
+                        <path d="M7 39h34"/>
+                        <path d="M5 43h38"/>
+                    </svg>
+                </div>
+
+                <h3>Contentieux administratif</h3>
+
+            </a>
+
+
+            <!-- 05 - Les affaires correctionnelles -->
+            <a href="les_affaires_correctionnelles.html"
+               class="expertise-card">
+
+                <div class="expertise-card-icon">
+                    <svg viewBox="0 0 48 48" fill="none"
+                         stroke="currentColor" stroke-width="1.6"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M24 5v7"/>
+                        <path d="M10 13h28"/>
+                        <path d="M24 12L10 17"/>
+                        <path d="M24 12l14 5"/>
+                        <path d="M10 17L4 29h12L10 17Z"/>
+                        <path d="M38 17l-6 12h12l-6-12Z"/>
+                        <path d="M24 12v25"/>
+                        <path d="M16 40h16"/>
+                    </svg>
+                </div>
+
+                <h3>Les affaires correctionnelles</h3>
+
+            </a>
+
+
+            <!-- 06 - Droit commercial -->
+            <a href="droit_commercial.html"
+               class="expertise-card">
+
+                <div class="expertise-card-icon">
+                    <svg viewBox="0 0 48 48" fill="none"
+                         stroke="currentColor" stroke-width="1.6"
+                         stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="5" y="16" width="38" height="27" rx="3"/>
+                        <path d="M16 16v-6h16v6"/>
+                        <path d="M5 25h38"/>
+                        <path d="M19 25v5h10v-5"/>
+                    </svg>
+                </div>
+
+                <h3>Droit commercial</h3>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     LAWYER PROFILE SECTION
+========================================= -->
+
+<section class="lawyer-section">
+
+    <div class="lawyer-container">
+
+        <!-- LEFT: LAWYER PORTRAIT -->
+        <div class="lawyer-image-wrapper">
+
+            <div class="lawyer-image-decoration"></div>
+
+            <img
+              src="assets/image/souad_benrahi.png"
+                alt="Maître Souad Benrahi, avocate à Agadir"
+                class="lawyer-image"
+            >
+
+        </div>
+
+
+        <!-- RIGHT: LAWYER CONTENT -->
+        <div class="lawyer-content">
+
+            <!-- Eyebrow -->
+            <div class="lawyer-eyebrow">
+                <span>MAÎTRE SOUAD BENRAHI</span>
+                <span class="lawyer-line"></span>
+            </div>
+
+
+            <!-- Heading -->
+            <h2 class="lawyer-title">
+                Une avocate engagée
+                <br>
+                à vos côtés
+            </h2>
+
+
+            <!-- Description -->
+            <p class="lawyer-description">
+Avocate inscrite au Barreau d’Agadir, Maître Souad Benrahi met son expérience, son expertise et son engagement au service de la défense de vos droits. Attentive à chaque situation, elle vous accompagne avec sérieux, écoute et bienveillance, en vous apportant des conseils clairs, précis et adaptés à vos besoins.
+
+Tout au long de votre dossier, elle veille à vous informer, à vous orienter et à défendre vos intérêts avec rigueur et détermination. Parce que chaque affaire est unique, elle prend le temps de comprendre vos préoccupations afin de vous proposer un accompagnement personnalisé, transparent et humain, à chaque étape de votre parcours.
+            </p>
+
+
+            <!-- Key Strengths -->
+            <ul class="lawyer-strengths">
+
+                <li>
+                    <span class="lawyer-check">
+                        <svg viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="9" fill="currentColor"/>
+                            <path d="M6 10l2.5 2.5L14 7"
+                                  stroke="white"
+                                  stroke-width="1.8"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>Expertise reconnue</span><br>
+                </li>
+
+                <li>
+                    <span class="lawyer-check">
+                        <svg viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="9" fill="currentColor"/>
+                            <path d="M6 10l2.5 2.5L14 7"
+                                  stroke="white"
+                                  stroke-width="1.8"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>Accompagnement personnalisé</span>
+                </li>
+
+                <li>
+                    <span class="lawyer-check">
+                        <svg viewBox="0 0 20 20" fill="none">
+                            <circle cx="10" cy="10" r="9" fill="currentColor"/>
+                            <path d="M6 10l2.5 2.5L14 7"
+                                  stroke="white"
+                                  stroke-width="1.8"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    <span>Disponibilité et écoute</span>
+                </li>
+
+            </ul>
+
+
+            <!-- Signature -->
+            <div class="lawyer-signature">
+                <span>Souad Benrahi</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     STATISTICS SECTION
+========================================= -->
+
+<section class="stats-section">
+
+    <div class="stats-container">
+
+        <!-- STAT 01 -->
+        <div class="stats-item">
+
+            <div class="stats-icon">
+                <svg viewBox="0 0 48 48" fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M24 5v36"/>
+                    <path d="M10 11h28"/>
+                    <path d="M24 5l-3 3h6l-3-3Z"/>
+
+                    <path d="M10 11L4 25h12L10 11Z"/>
+                    <path d="M38 11l-6 14h12l-6-14Z"/>
+
+                    <path d="M4 25c0 5 12 5 12 0"/>
+                    <path d="M32 25c0 5 12 5 12 0"/>
+
+                    <path d="M17 41h14"/>
+                    <path d="M20 37h8"/>
+
+                </svg>
+            </div>
+
+            <div class="stats-info">
+                <h3 class="stats-number">10+</h3>
+                <p class="stats-label">Ans d'expérience</p>
+            </div>
+
+        </div>
+
+
+        <!-- DIVIDER -->
+        <div class="stats-divider"></div>
+
+
+        <!-- STAT 02 -->
+        <div class="stats-item">
+
+            <div class="stats-icon">
+                <svg viewBox="0 0 48 48" fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <circle cx="24" cy="12" r="6"/>
+                    <circle cx="10" cy="17" r="4"/>
+                    <circle cx="38" cy="17" r="4"/>
+
+                    <path d="M11 40v-5c0-7 5-12 13-12s13 5 13 12v5"/>
+
+                    <path d="M2 39v-4c0-5 3-8 8-8"/>
+                    <path d="M46 39v-4c0-5-3-8-8-8"/>
+
+                </svg>
+            </div>
+
+            <div class="stats-info">
+                <h3 class="stats-number">500+</h3>
+                <p class="stats-label">Clients accompagnés</p>
+            </div>
+
+        </div>
+
+
+        <!-- DIVIDER -->
+        <div class="stats-divider"></div>
+
+
+        <!-- STAT 03 -->
+        <div class="stats-item">
+
+            <div class="stats-icon">
+                <svg viewBox="0 0 48 48" fill="none"
+                     stroke="currentColor"
+                     stroke-width="1.5"
+                     stroke-linecap="round"
+                     stroke-linejoin="round">
+
+                    <path d="M24 4L40 10v12c0 11-7 18-16 22C15 40 8 33 8 22V10L24 4Z"/>
+
+                    <path d="M16 24l5 5 11-12"/>
+
+                </svg>
+            </div>
+
+            <div class="stats-info">
+                <h3 class="stats-number">100%</h3>
+                <p class="stats-label">Engagement</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+    <!-- faq -->
+
+<section class="lw-faq" id="faq" aria-labelledby="lw-faq-title">
+  <div class="lw-faq__inner">
+    <div class="lw-faq__left">
+      <span class="lw-faq__label">FAQ.</span>
+      <h2 class="lw-faq__title" id="lw-faq-title">
+        Questions fréquentes
+      </h2>
+      <p class="lw-faq__sub">
+        Vous avez une autre question ? Veuillez contacter notre équipe.
+      </p>
+      <a class="lw-faq__cta" href="#contact">Contactez notre équipe</a>
+    </div>
+
+    <ul class="lw-faq__list">
+      <li class="lw-faq__item is-open">
+        <button
+          class="lw-faq__q"
+          type="button"
+          aria-expanded="true"
+          aria-controls="lw-faq-a1"
+          id="lw-faq-q1"
+        >
+          <span>Quels sont les horaires du cabinet ?</span>
+          <svg
+            class="lw-faq__icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div
+          class="lw-faq__panel"
+          id="lw-faq-a1"
+          role="region"
+          aria-labelledby="lw-faq-q1"
+        >
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a">
+              Le cabinet reçoit du lundi au vendredi, de 9h00 à 16h30. Il est conseillé d'appeler
+              le 06 48 85 16 04 ou d'écrire sur WhatsApp pour fixer un rendez-vous.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button
+          class="lw-faq__q"
+          type="button"
+          aria-expanded="false"
+          aria-controls="lw-faq-a2"
+          id="lw-faq-q2"
+        >
+          <span>Où se trouve le cabinet ?</span>
+          <svg
+            class="lw-faq__icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div
+          class="lw-faq__panel"
+          id="lw-faq-a2"
+          role="region"
+          aria-labelledby="lw-faq-q2"
+        >
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a">
+              Résidence Yasmine, Bloc A, rez-de-chaussée, n° 6, à l'angle du boulevard
+              Al Moukaouama et du boulevard Al Qadi Ayad, à Agadir. La carte se trouve en bas
+              de cette page.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button
+          class="lw-faq__q"
+          type="button"
+          aria-expanded="false"
+          aria-controls="lw-faq-a3"
+          id="lw-faq-q3"
+        >
+          <span>Quels types de dossiers traitez-vous ?</span>
+          <svg
+            class="lw-faq__icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div
+          class="lw-faq__panel"
+          id="lw-faq-a3"
+          role="region"
+          aria-labelledby="lw-faq-q3"
+        >
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a">
+              Le cabinet intervient notamment en droit de la famille, droit du travail, droit
+              immobilier, droit des affaires et droit pénal. Contactez-nous pour nous présenter
+              votre situation : nous vous dirons si nous pouvons vous accompagner.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button
+          class="lw-faq__q"
+          type="button"
+          aria-expanded="false"
+          aria-controls="lw-faq-a4"
+          id="lw-faq-q4"
+        >
+          <span>Combien de temps dure une procédure de divorce ?</span>
+          <svg
+            class="lw-faq__icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div
+          class="lw-faq__panel"
+          id="lw-faq-a4"
+          role="region"
+          aria-labelledby="lw-faq-q4"
+        >
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a">
+              Cela dépend du type de divorce, de la présence d'enfants et des tentatives de
+              conciliation imposées par le tribunal. Lors de la consultation, nous vous expliquons
+              la procédure adaptée à votre situation et les délais à prévoir.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button
+          class="lw-faq__q"
+          type="button"
+          aria-expanded="false"
+          aria-controls="lw-faq-a5"
+          id="lw-faq-q5"
+        >
+          <span>J'ai été licencié(e) : que faire ?</span>
+          <svg
+            class="lw-faq__icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div
+          class="lw-faq__panel"
+          id="lw-faq-a5"
+          role="region"
+          aria-labelledby="lw-faq-q5"
+        >
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a">
+              Conservez tous vos documents (contrat, bulletins de paie, certificat de travail,
+              courriers) et contactez le cabinet rapidement, car certains délais sont courts.
+              Nous examinerons le caractère abusif du licenciement et les indemnités dues.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button
+          class="lw-faq__q"
+          type="button"
+          aria-expanded="false"
+          aria-controls="lw-faq-a6"
+          id="lw-faq-q6"
+        >
+          <span>Que dois-je apporter au premier rendez-vous ?</span>
+          <svg
+            class="lw-faq__icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div
+          class="lw-faq__panel"
+          id="lw-faq-a6"
+          role="region"
+          aria-labelledby="lw-faq-q6"
+        >
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a">
+              Votre CIN et tous les documents liés à l'affaire : contrats, jugements antérieurs,
+              actes, courriers ou attestations. Nous verrons ensemble ce qui manque.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button
+          class="lw-faq__q"
+          type="button"
+          aria-expanded="false"
+          aria-controls="lw-faq-a7"
+          id="lw-faq-q7"
+        >
+          <span>Comment sont fixés les honoraires ?</span>
+          <svg
+            class="lw-faq__icon"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+            aria-hidden="true"
+          >
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+        <div
+          class="lw-faq__panel"
+          id="lw-faq-a7"
+          role="region"
+          aria-labelledby="lw-faq-q7"
+        >
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a">
+              Selon la nature et la complexité du dossier. Ils sont convenus clairement avant
+              toute démarche, conformément aux règles de la profession d'avocat.
+            </p>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+    <!-- cta -->
+    <section class="lw-cta" id="cta" aria-labelledby="lw-cta-title">
+  <div class="lw-cta__box">
+    <h2 class="lw-cta__title" id="lw-cta-title">
+      Vous faites face à des difficultés juridiques ? Nous sommes là pour vous aider
+    </h2>
+    <p class="lw-cta__text">
+      Des litiges complexes aux affaires juridiques du quotidien, faites-nous confiance pour vous accompagner.
+    </p>
+    <a class="lw-cta__btn" href="#contact">Commencer</a>
+  </div>
+</section>
+
+    <!-- footer -->
+  <footer class="lw-foot" id="footer">
+      <div class="lw-foot__inner">
+        <div class="lw-foot__top">
+          <div class="lw-foot__brand-col">
+            <div class="lw-foot__brand">
+              <img src="assets/logo/Souadbenrahi_vertical.svg" alt="">
+            </div>
+            <!-- <p class="lw-foot__about">
+              A law firm dedicated to providing exceptional legal services
+              across a wide range of practice areas.
+            </p> -->
+          </div>
+
+          <nav aria-label="Explore">
+            <h3 class="lw-foot__heading">Explore</h3>
+            <ul class="lw-foot__list">
+              <li><a href="/">Accueil</a></li>
+              <li><a href="about.html">À propos</a></li>
+              <li><a href="contact.html">Contactez-nous</a></li>
+              <!-- <li><a href="#case-studies">Case Studies</a></li>
+              <li><a href="#attorneys">Our Attorneys</a></li> -->
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+
+          <nav aria-label="Services">
+            <h3 class="lw-foot__heading">Services</h3>
+            <ul class="lw-foot__list">
+              <li><a href="droit_de_la_famille.html">Droit de la famille</a></li>
+              <li><a href="droit_social.html">Droit social</a></li>
+              <li><a href="droit_civil.html">Droit civil</a></li>
+              <li><a href="Contentieux_administratif.html">Contentieux administratif</a></li>
+              <li><a href="les_affaires_correctionnelles.html">les affaires correctionelles</a></li>
+              <li><a href="droit_commercial.html">Droit commercial</a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <h3 class="lw-foot__heading">Contact</h3>
+            <ul class="lw-foot__list">
+              <li>Angle bd Al Moukaouama et bd Al Qadi Ayad, Résidence Yasmine, Bloc A, rez-de-chaussée, n° 6  Agadir</li>
+              <li><a href="tel:+000000000000">+212 6 48 85 16 04</a></li>
+              <li>
+                <a href="mailto:hello@yourfirm.com">hello@yourfirm.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lw-foot__bottom">
+          <p class="lw-foot__copy">
+            &copy; 2026 Firm Name. All rights reserved.
+          </p>
+          <ul class="lw-foot__social">
+            <li>
+              <a href="#" aria-label="Instagram">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle
+                    cx="17.5"
+                    cy="6.5"
+                    r="1"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path
+                    d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5c0-1.5 1-2.5 2.5-2.5S17 11 17 12.5V16"
+                  />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 4l16 16M20 4 4 20" />
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+  </footer>
+
+    <!-- scripts -->
+    <script src="scripts/navbar.js"></script>
+    <script src="scripts/faq.js"></script>
+    <script src="scripts/language-switcher.js"></script>
+  </body>
+</html>

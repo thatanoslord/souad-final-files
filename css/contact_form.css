@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: "Manrope", sans-serif;
+  color: #16214d;
+  background: #fff;
+}
+a:hover {
+  color: #7d5f16;
+}
+img {
+  max-width: 100%;
+}
+.s1 {
+  font-family: "Manrope", sans-serif;
+  color: #16214d;
+  background: #fff;
+}
+
+/* ---------- Hero ---------- */
+.s2 {
+  background:
+    url("/assets/image/social_law_bg.png") center / cover no-repeat,
+    #1b2456;
+  color: #fff;
+  min-height: 480px; /* grows if the text needs more room */
+  display: flex;
+  align-items: flex-end;
+}
+.s3 {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 140px clamp(16px, 4vw, 24px) clamp(40px, 8vw, 80px);
+}
+.s4 {
+  color: #c9a043;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+.s5 {
+  font-weight: 500;
+  font-size: clamp(32px, 5vw, 60px);
+  line-height: 1.15;
+  margin: 14px 0;
+}
+.s6 {
+  color: #c9a043;
+}
+.s7 {
+  max-width: 520px;
+  line-height: 1.7;
+  margin: 0;
+  color: #d5d8e6;
+}
+
+/* ---------- Contact section ---------- */
+.s8 {
+  background: #fff;
+}
+.s9 {
+  width: 100%; /* was 1400px: this caused the overflow */
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: clamp(40px, 7vw, 80px) clamp(16px, 4vw, 24px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(32px, 4vw, 48px);
+}
+.s10 {
+  flex: 1 1 min(100%, 300px);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  overflow-wrap: anywhere; /* long e-mail addresses */
+}
+.s11 {
+  font-weight: 500;
+  font-size: clamp(26px, 4vw, 34px);
+  margin: 0;
+}
+.s12 {
+  border-top: 1px solid #ddd6c8;
+  padding-top: 18px;
+}
+.s13 {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #7d5f16;
+}
+.s14 {
+  font-size: 17px;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+.s15 {
+  flex: 2 1 min(100%, 440px);
+  min-width: 0;
+  background: #fff;
+  padding: clamp(18px, 4vw, 36px);
+  box-shadow: 0 12px 40px rgba(22, 33, 77, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.s16 {
+  font-weight: 500;
+  font-size: clamp(23px, 3.5vw, 30px);
+  margin: 0;
+}
+.s17 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.s18 {
+  flex: 1 1 min(100%, 220px);
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+.s19,
+.s20,
+.s22 {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #cfd2dc;
+  background: #fff;
+  font: inherit;
+  font-size: 16px; /* prevents zoom on iPhone */
+}
+.s19 {
+  height: 48px;
+  padding: 0 14px;
+}
+.s20 {
+  height: 48px;
+  padding: 0 10px;
+}
+.s21 {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+.s22 {
+  padding: 14px;
+  resize: vertical;
+}
+.s23 {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.s23 input {
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+.s24 {
+  align-self: flex-start;
+  background: #16214d;
+  color: #fff;
+  border: 0;
+  min-height: 52px;
+  padding: 12px 30px;
+  font: 600 15px "Manrope", sans-serif;
+  cursor: pointer;
+}
+
+/* ---------- Map ---------- */
+.s25 {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: clamp(40px, 7vw, 80px) clamp(16px, 4vw, 24px);
+}
+.s26 {
+  font-weight: 500;
+  font-size: clamp(26px, 4vw, 34px);
+  margin: 0 0 24px;
+}
+.map {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 55vw, 500px);
+  border: 0;
+}
+#status {
+  margin: 0;
+  font-size: 14px;
+}
+.invalid {
+  outline: 2px solid #b3261e;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  .s2 {
+    min-height: 400px;
+  }
+  .s24 {
+    align-self: stretch;
+  }
+}

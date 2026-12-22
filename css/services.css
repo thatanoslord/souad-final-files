@@ -1,0 +1,358 @@
+.sf {
+  padding: 72px 24px;
+  font:
+    16px/1.65 Manrope,
+    sans-serif;
+  color: #444a5c;
+}
+.sf *,
+.sf *::before {
+  box-sizing: border-box;
+}
+.sf-wrap {
+ width: 1400px;
+  margin: 0 auto;
+}
+.sf h1,
+.sf h2 {
+  font-family: "manrope", sans-serif;
+  font-weight: 500;
+  line-height: 1.2;
+  color: #161f48;
+}
+.sf h2 {
+  margin: 0 0 24px;
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.sf-hero {
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  background:
+    /* linear-gradient(rgba(17, 26, 66, 0.75), rgba(17, 26, 66, 0.75)), */
+
+    url("/assets/image/family_law_bg.png") center / cover no-repeat,
+    #1b2456;
+}
+.sf-hero-text {
+  max-width: 680px;
+  color: #fff;
+}
+.sf-hero h1 {
+  margin: 0 0 18px;
+  font-size: clamp(38px, 6vw, 56px);
+  color: #fff;
+}
+.sf-crumb a {
+  color: inherit;
+}
+.sf-lead {
+  margin: 0 0 28px;
+  font-size: 19px;
+}
+.sf-btn {
+  display: inline-block;
+  padding: 15px 24px;
+  background: #fff;
+  color: #1b2456;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.sf-btn:hover {
+  background: #c9a24a;
+}
+
+.sf-about {
+  background: #fff;
+}
+.sf-columns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 40px;
+}
+.sf-main {
+  flex: 2 1 480px;
+}
+.sf-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-top: 20px;
+  background: #e9e5dd;
+}
+.sf-aside {
+  flex: 1 1 260px;
+  padding: 28px;
+  background: #161f48;
+}
+.sf .sf-aside h2 {
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+.sf-aside h2 {
+  color: #fff;
+}
+.sf-aside a {
+  display: block;
+  padding: 12px 0;
+  border-bottom: 1px solid #e6e6e6;
+  color: #ffffff;
+  text-decoration: none;
+  transition: padding 0.2s;
+}
+.sf-aside a:hover {
+  padding-left: 8px;
+}
+
+.sf-services {
+  background: #fff;
+}
+.sf-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+}
+.sf-card {
+  padding: 28px;
+  background: #161f48;
+  border-top: 3px solid transparent;
+}
+.sf-card:hover {
+  border-top-color: #c9a24a;
+}
+.sf-card h3 {
+  margin: 0 0 10px;
+  font-size: 21px;
+  color: #fff;
+}
+.sf-card p {
+  margin: 0;
+  color: #fff;
+}
+
+/* Scroll animation: applied only when JavaScript runs */
+.sf-reveal.is-hidden {
+  opacity: 0;
+  transform: translateY(24px);
+}
+.sf-reveal {
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sf-reveal {
+    transition: none;
+  }
+}
+
+
+
+
+/* =========================================
+   RESPONSIVE DESIGN — ABOUT & SERVICES
+========================================= */
+
+/* Fix container width */
+.sf-wrap {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+
+  .sf {
+    padding: 60px 28px;
+  }
+
+  /* About section */
+  .sf-columns {
+    gap: 28px;
+    align-items: stretch;
+  }
+
+  .sf-main {
+    flex: 1 1 60%;
+  }
+
+  .sf-aside {
+    flex: 1 1 30%;
+    padding: 24px;
+  }
+
+  .sf-photo {
+    aspect-ratio: 16 / 9;
+  }
+
+  /* Services grid */
+  .sf-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .sf-card {
+    padding: 24px;
+  }
+
+  .sf-card h3 {
+    font-size: 19px;
+  }
+}
+
+/* Tablets and large phones */
+@media (max-width: 768px) {
+
+  .sf {
+    padding: 52px 22px;
+  }
+
+  .sf h2 {
+    font-size: clamp(27px, 5vw, 36px);
+    margin-bottom: 20px;
+  }
+
+  /* About section: stack columns */
+  .sf-columns {
+    flex-direction: column;
+    gap: 32px;
+    align-items: stretch;
+  }
+
+  .sf-main,
+  .sf-aside {
+    width: 100%;
+    flex: 1 1 auto;
+  }
+
+  .sf-main p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .sf-photo {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin-top: 24px;
+  }
+
+  .sf-aside {
+    padding: 26px;
+  }
+
+  /* Services grid */
+  .sf-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .sf-card {
+    padding: 22px;
+  }
+
+  .sf-card h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  .sf-card p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+
+  .sf {
+    padding: 42px 18px;
+  }
+
+  .sf h2 {
+    font-size: 28px;
+    line-height: 1.25;
+    margin-bottom: 18px;
+  }
+
+  /* About section */
+  .sf-columns {
+    gap: 28px;
+  }
+
+  .sf-main p {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .sf-photo {
+    aspect-ratio: 4 / 3;
+    margin-top: 20px;
+  }
+
+  .sf-aside {
+    padding: 22px;
+  }
+
+  .sf .sf-aside h2 {
+    font-size: 20px;
+  }
+
+  .sf-aside a {
+    font-size: 14px;
+    padding: 13px 0;
+  }
+
+  /* Services: one card per row */
+  .sf-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .sf-card {
+    padding: 24px;
+  }
+
+  .sf-card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+  }
+
+  .sf-card p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 360px) {
+
+  .sf {
+    padding: 36px 14px;
+  }
+
+  .sf h2 {
+    font-size: 25px;
+  }
+
+  .sf-card {
+    padding: 20px;
+  }
+
+  .sf-aside {
+    padding: 18px;
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .sf-reveal {
+    transition: none !important;
+    transform: none !important;
+  }
+}

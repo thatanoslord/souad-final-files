@@ -1,0 +1,1507 @@
+/* Design size: 1904 x 469. Desktop values are px / 19.04 = cqw */
+.about-hero {
+    --photo: url("/assets/image/about_bg.png");
+  container-type: inline-size;
+  background: #0b1921;
+}
+.about-hero__box {
+  position: relative;
+  aspect-ratio: 1904/469;
+  background: var(--photo) center/cover;
+}
+.about-hero__dot {
+  position: absolute;
+  left: 7.563cqw;
+  top: 8.561cqw;
+  width: 0.525cqw;
+  height: 0.525cqw;
+  border-radius: 50%;
+  background: #c4933f;
+}
+.about-hero h1,
+.about-hero p {
+  position: absolute;
+  margin: 0;
+  color: #fff;
+  white-space: nowrap;
+  -webkit-font-smoothing: antialiased;
+}
+.about-hero h1 {
+  left: 18.75cqw;
+  top: 15.546cqw;
+  font:
+    italic 600 3.361cqw/1 "Playfair Display",
+    Georgia,
+    serif;
+}
+.about-hero p {
+  left: 61.765cqw;
+  top: 15.546cqw;
+  font:
+    400 0.893cqw/1.681cqw "DM Sans",
+    Arial,
+    sans-serif;
+  color: #dfe2e4;
+}
+.about-hero span {
+  display: block;
+  width: max-content;
+}
+@media (max-width: 900px) {
+  .about-hero__box {
+    aspect-ratio: auto;
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 32px 24px;
+    box-sizing: border-box;
+    background:
+      linear-gradient(transparent 35%, #0b1921 90%),
+      var(--photo) 60% top/cover;
+  }
+  .about-hero__dot {
+    left: 24px;
+    top: 24px;
+    width: 10px;
+    height: 10px;
+  }
+  .about-hero h1,
+  .about-hero p {
+    position: static;
+    white-space: normal;
+  }
+  .about-hero h1 {
+    font-size: 44px;
+    margin-bottom: 12px;
+  }
+  .about-hero p {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+  .about-hero span {
+    display: inline;
+  }
+}
+
+
+/* =========================================
+   CABINET INTRO SECTION
+========================================= */
+
+.cabinet-intro {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 65px 24px;
+    box-sizing: border-box;
+}
+
+.cabinet-intro *,
+.cabinet-intro *::before,
+.cabinet-intro *::after {
+    box-sizing: border-box;
+}
+
+/* Main container */
+
+.cabinet-intro__container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+
+    gap: 65px;
+}
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.cabinet-intro__image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    aspect-ratio: 1.13 / 1;
+    isolation: isolate;
+}
+
+.cabinet-intro__image-decoration {
+    position: absolute;
+    z-index: -1;
+
+    width: 90%;
+    height: 85%;
+
+    left: -25px;
+    top: 28px;
+
+    background-color: #f0ece5;
+    border-radius: 12px;
+}
+
+.cabinet-intro__image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 9px;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.cabinet-intro__content {
+    width: 100%;
+    max-width: 650px;
+}
+
+/* Eyebrow */
+
+.cabinet-intro__eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 20px;
+
+    color: #101d3d;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.cabinet-intro__line {
+    display: block;
+    width: 100px;
+    height: 1px;
+    background-color: #d5d0c7;
+}
+
+/* Heading */
+
+.cabinet-intro__title {
+    margin: 0 0 20px;
+
+    color: #101b37;
+
+    font-family: "manrope", sans-serif;
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 400;
+    line-height: 1.16;
+    letter-spacing: -1px;
+}
+
+/* Description */
+
+.cabinet-intro__description {
+    margin: 0 0 25px;
+
+    max-width: 620px;
+
+    color: #292d36;
+
+    font-family: "manrope", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.7;
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.cabinet-intro__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 13px 20px;
+
+    background-color: #101e40;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+    border-radius: 5px;
+
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.cabinet-intro__button:hover {
+    background-color: #25385e;
+    transform: translateY(-2px);
+}
+
+.cabinet-intro__arrow {
+    font-size: 19px;
+    line-height: 1;
+
+    transition: transform 0.3s ease;
+}
+
+.cabinet-intro__button:hover .cabinet-intro__arrow {
+    transform: translateX(4px);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .cabinet-intro {
+        padding: 55px 30px;
+    }
+
+    .cabinet-intro__container {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 40px;
+    }
+
+    .cabinet-intro__title {
+        font-size: 30px;
+    }
+
+    .cabinet-intro__description {
+        font-size: 14px;
+    }
+
+    .cabinet-intro__image-decoration {
+        left: -15px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .cabinet-intro {
+        padding: 50px 22px;
+    }
+
+    .cabinet-intro__container {
+        grid-template-columns: 1fr;
+        gap: 42px;
+    }
+
+    .cabinet-intro__image-wrapper {
+        width: calc(100% - 15px);
+        max-width: 520px;
+        margin: 0 auto;
+        aspect-ratio: 1.15 / 1;
+    }
+
+    .cabinet-intro__image-decoration {
+        left: -15px;
+        top: 18px;
+    }
+
+    .cabinet-intro__content {
+        max-width: 100%;
+    }
+
+    .cabinet-intro__eyebrow {
+        margin-bottom: 16px;
+        font-size: 11px;
+    }
+
+    .cabinet-intro__line {
+        width: 75px;
+    }
+
+    .cabinet-intro__title {
+        font-size: 30px;
+        line-height: 1.2;
+        margin-bottom: 16px;
+    }
+
+    .cabinet-intro__description {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 22px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 400px) {
+
+    .cabinet-intro {
+        padding: 40px 18px;
+    }
+
+    .cabinet-intro__title {
+        font-size: 26px;
+    }
+
+    .desktop-break {
+        display: none;
+    }
+
+    .cabinet-intro__button {
+        padding: 12px 16px;
+    }
+
+}
+
+
+/* =========================================
+   NOS VALEURS SECTION
+========================================= */
+
+.values-section {
+    width: 100%;
+    background-color: #f6f6f6;
+    padding: 45px 24px 40px;
+    box-sizing: border-box;
+}
+
+.values-section *,
+.values-section *::before,
+.values-section *::after {
+    box-sizing: border-box;
+}
+
+/* Main Container */
+
+.values-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADER
+========================================= */
+
+.values-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Eyebrow */
+
+.values-eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+
+    margin-bottom: 12px;
+
+    color: #101e40;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.values-line {
+    display: block;
+    width: 140px;
+    height: 1px;
+    background-color: #d8d5cf;
+}
+
+/* Main Heading */
+
+.values-title {
+    margin: 0;
+
+    color: #101b37;
+
+    font-family: "manrope", sans-serif;
+    font-size: clamp(25px, 2.5vw, 36px);
+    font-weight: 400;
+    line-height: 1.25;
+    letter-spacing: -0.7px;
+}
+
+/* =========================================
+   VALUES GRID
+========================================= */
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    width: 100%;
+    align-items: stretch;
+}
+
+/* Individual Card */
+
+.value-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    text-align: center;
+
+    padding: 12px 15px 5px;
+
+    min-width: 0;
+}
+
+/* Vertical separators */
+
+.value-card:not(:last-child)::after {
+    content: "";
+
+    position: absolute;
+
+    top: 8px;
+    right: 0;
+
+    width: 1px;
+    height: 90px;
+
+    background-color: #dedede;
+}
+
+/* =========================================
+   ICONS
+========================================= */
+
+.value-icon {
+    width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #101e40;
+
+    margin-bottom: 9px;
+
+    transition: transform 0.3s ease;
+}
+
+.value-icon svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.value-card:hover .value-icon {
+    transform: translateY(-4px);
+}
+
+/* =========================================
+   CARD TEXT
+========================================= */
+
+.value-name {
+    margin: 0 0 8px;
+
+    color: #101b37;
+
+    font-family: "manrope", sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.value-description {
+    margin: 0;
+
+    color: #484848;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.55;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .values-section {
+        padding: 45px 25px;
+    }
+
+    .values-title {
+        font-size: 29px;
+    }
+
+    .values-line {
+        width: 90px;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .value-card {
+        padding: 12px 8px;
+    }
+
+    .value-name {
+        font-size: 15px;
+    }
+
+    .value-description {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .values-section {
+        padding: 40px 20px;
+    }
+
+    .values-header {
+        margin-bottom: 28px;
+    }
+
+    .values-eyebrow {
+        font-size: 10px;
+        gap: 10px;
+    }
+
+    .values-line {
+        width: 55px;
+    }
+
+    .values-title {
+        font-size: 27px;
+        max-width: 450px;
+        margin: 0 auto;
+    }
+
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 25px;
+    }
+
+    .value-card {
+        padding: 12px 8px 15px;
+    }
+
+    .value-card:nth-child(2)::after {
+        display: none;
+    }
+
+    .value-card:nth-child(3)::after {
+        display: block;
+    }
+
+    .value-icon {
+        width: 42px;
+        height: 42px;
+        margin-bottom: 10px;
+    }
+
+    .value-name {
+        font-size: 16px;
+    }
+
+    .value-description {
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .values-section {
+        padding: 35px 14px;
+    }
+
+    .values-title {
+        font-size: 24px;
+    }
+
+    .values-line {
+        width: 35px;
+    }
+
+    .value-name {
+        font-size: 14px;
+    }
+
+    .value-description {
+        font-size: 11px;
+    }
+
+}
+
+
+
+/* =========================================
+   NOTRE EXPERTISE SECTION
+========================================= */
+
+.expertise-section {
+    width: 100%;
+    padding: 100px 24px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.expertise-section *,
+.expertise-section *::before,
+.expertise-section *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.expertise-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    align-items: center;
+    gap: 65px;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.expertise-content {
+    width: 100%;
+    max-width: 550px;
+}
+
+/* Eyebrow */
+
+.expertise-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 30px;
+
+    color: #101e40;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.expertise-line {
+    display: block;
+    width: 100px;
+    height: 1px;
+    background-color: #d8d3ca;
+}
+
+/* Heading */
+
+.expertise-title {
+    margin: 0 0 30px;
+
+    color: #101b37;
+
+    font-family: "manrope", sans-serif;
+    font-size: clamp(29px, 3vw, 42px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+/* Description */
+
+.expertise-description {
+    max-width: 510px;
+
+    margin: 0 0 23px;
+
+    color: #30333b;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+}
+
+/* =========================================
+   BUTTON
+========================================= */
+
+/* .expertise-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    padding: 12px 17px;
+
+    background-color: #101e40;
+    color: #ffffff;
+
+    border-radius: 5px;
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.expertise-button:hover {
+    background-color: #293c61;
+    transform: translateY(-2px);
+}
+
+.expertise-arrow {
+    font-size: 19px;
+    line-height: 1;
+
+    transition: transform 0.3s ease;
+}
+
+.expertise-button:hover .expertise-arrow {
+    transform: translateX(4px);
+} */
+
+/* =========================================
+   RIGHT: EXPERTISE GRID
+========================================= */
+
+.expertise-grid {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+}
+
+/* Individual Cards */
+
+.expertise-card {
+    min-width: 0;
+    min-height: 130px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 15px 10px;
+
+    background-color: #f7f7f7;
+    border: 1px solid transparent;
+    border-radius: 10px;
+
+    color: #101e40;
+    text-align: center;
+    text-decoration: none;
+
+    transition:
+        background-color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.expertise-card:hover {
+    background-color: #ffffff;
+    border-color: #dcd8d0;
+    transform: translateY(-4px);
+}
+
+/* =========================================
+   CARD ICONS
+========================================= */
+
+.expertise-card-icon {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #101e40;
+
+    flex-shrink: 0;
+}
+
+.expertise-card-icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* =========================================
+   CARD TITLES
+========================================= */
+
+.expertise-card h3 {
+    max-width: 150px;
+    margin: 0 auto;
+
+    color: #101b37;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-align: center;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .expertise-section {
+        padding: 55px 25px;
+    }
+
+    .expertise-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .expertise-title {
+        font-size: 30px;
+    }
+
+    .expertise-grid {
+        gap: 10px;
+    }
+
+    .expertise-card {
+        min-height: 115px;
+    }
+
+    .expertise-card h3 {
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .expertise-section {
+        padding: 45px 20px;
+    }
+
+    .expertise-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .expertise-content {
+        max-width: 100%;
+    }
+
+    .expertise-title {
+        font-size: 30px;
+        max-width: 500px;
+    }
+
+    .expertise-description {
+        font-size: 14px;
+    }
+
+    .expertise-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .expertise-card {
+        min-height: 120px;
+        padding: 15px 8px;
+    }
+
+    .expertise-card-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .expertise-card h3 {
+        font-size: 11px;
+        max-width: 145px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .expertise-section {
+        padding: 40px 15px;
+    }
+
+    .expertise-title {
+        font-size: 26px;
+    }
+
+    .expertise-grid {
+        gap: 9px;
+    }
+
+    .expertise-card {
+        min-height: 110px;
+    }
+
+    .expertise-card h3 {
+        font-size: 11px;
+    }
+
+}
+
+
+
+/* =========================================
+   LAWYER PROFILE SECTION
+========================================= */
+
+.lawyer-section {
+    width: 100%;
+    padding: 65px 24px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+.lawyer-section *,
+.lawyer-section *::before,
+.lawyer-section *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.lawyer-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+
+    gap: 75px;
+}
+
+/* =========================================
+   LEFT: IMAGE
+========================================= */
+
+.lawyer-image-wrapper {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    max-width: 470px;
+
+    aspect-ratio: 0.87 / 1;
+
+    margin: 0 auto;
+}
+
+.lawyer-image-decoration {
+    position: absolute;
+    z-index: -1;
+
+    width: 88%;
+    height: 88%;
+
+    left: -25px;
+    top: 30px;
+
+    background-color: #f0ece5;
+    border-radius: 12px;
+}
+
+.lawyer-image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center 30%;
+
+    border-radius: 9px;
+}
+
+/* =========================================
+   RIGHT: CONTENT
+========================================= */
+
+.lawyer-content {
+    width: 100%;
+    max-width: 650px;
+}
+
+/* Eyebrow */
+
+.lawyer-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    margin-bottom: 18px;
+
+    color: #101e40;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+}
+
+.lawyer-line {
+    display: block;
+
+    width: 100px;
+    height: 1px;
+
+    background-color: #d8d3ca;
+}
+
+/* Heading */
+
+.lawyer-title {
+    margin: 0 0 17px;
+
+    color: #101b37;
+
+    font-family: "manrope", sans-serif;
+    font-size: clamp(30px, 3vw, 42px);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+/* Description */
+
+.lawyer-description {
+    max-width: 620px;
+
+    margin: 0 0 30px;
+
+    color: #30333b;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   STRENGTHS LIST
+========================================= */
+
+.lawyer-strengths {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+.lawyer-strengths li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #252a35;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.lawyer-check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 15px;
+    height: 15px;
+
+    flex-shrink: 0;
+
+    color: #101e40;
+}
+
+.lawyer-check svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* =========================================
+   SIGNATURE
+========================================= */
+
+.lawyer-signature {
+    margin-top: 25px;
+
+    color: #101b37;
+}
+
+.lawyer-signature span {
+    display: inline-block;
+    font-family: "Brush Script MT", "Segoe Script", cursive;
+    font-size: 42px;
+    font-style: italic;
+    font-weight: 400;
+
+    transform: rotate(-5deg);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .lawyer-section {
+        padding: 55px 25px;
+    }
+
+    .lawyer-container {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 40px;
+    }
+
+    .lawyer-title {
+        font-size: 31px;
+    }
+
+    .lawyer-description {
+        font-size: 13px;
+    }
+
+    .lawyer-image-decoration {
+        left: -15px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .lawyer-section {
+        padding: 45px 20px;
+    }
+
+    .lawyer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .lawyer-image-wrapper {
+        width: calc(100% - 15px);
+        max-width: 430px;
+
+        aspect-ratio: 0.95 / 1;
+    }
+
+    .lawyer-image-decoration {
+        left: -15px;
+        top: 20px;
+    }
+
+    .lawyer-content {
+        max-width: 100%;
+    }
+
+    .lawyer-eyebrow {
+        font-size: 10px;
+        gap: 10px;
+    }
+
+    .lawyer-line {
+        width: 70px;
+    }
+
+    .lawyer-title {
+        font-size: 31px;
+    }
+
+    .lawyer-description {
+        font-size: 14px;
+    }
+
+    .lawyer-strengths li {
+        font-size: 13px;
+    }
+
+    .lawyer-signature {
+        margin-top: 23px;
+    }
+
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .lawyer-section {
+        padding: 40px 16px;
+    }
+
+    .lawyer-title {
+        font-size: 27px;
+    }
+
+    .lawyer-signature span {
+        font-size: 30px;
+    }
+
+}
+
+
+
+/* =========================================
+   STATISTICS SECTION
+========================================= */
+
+.stats-section {
+    width: 100%;
+    padding: 60px 24px;
+
+    background-color: #101e40;
+
+    box-sizing: border-box;
+}
+
+.stats-section *,
+.stats-section *::before,
+.stats-section *::after {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.stats-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+/* =========================================
+   STAT ITEM
+========================================= */
+
+.stats-item {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 25px;
+
+    padding: 5px 20px;
+}
+
+/* =========================================
+   ICON
+========================================= */
+
+.stats-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    color: #ffffff;
+}
+
+.stats-icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* =========================================
+   STAT INFORMATION
+========================================= */
+
+.stats-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.stats-number {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "manrope", sans-serif;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.stats-label {
+    margin: 0;
+
+    color: #e1e5ef;
+
+    font-family: "manrope", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+/* =========================================
+   VERTICAL DIVIDERS
+========================================= */
+
+.stats-divider {
+    width: 1px;
+    height: 55px;
+
+    flex-shrink: 0;
+
+    background-color: rgba(255, 255, 255, 0.45);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .stats-section {
+        padding: 25px 15px;
+    }
+
+    .stats-item {
+        gap: 15px;
+        padding: 5px 12px;
+    }
+
+    .stats-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .stats-number {
+        font-size: 27px;
+    }
+
+    .stats-label {
+        font-size: 11px;
+    }
+
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .stats-section {
+        padding: 30px 20px;
+    }
+
+    .stats-container {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .stats-item {
+        justify-content: flex-start;
+        width: 100%;
+        gap: 22px;
+        padding: 0 15px;
+    }
+
+    .stats-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .stats-number {
+        font-size: 29px;
+    }
+
+    .stats-label {
+        font-size: 12px;
+    }
+
+    .stats-divider {
+        width: 100%;
+        height: 1px;
+    }
+
+}

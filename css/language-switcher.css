@@ -1,0 +1,59 @@
+/* Load after your navigation CSS */
+.nav__actions { display: flex; align-items: center; gap: 20px; }
+.lang { position: relative; }
+
+.lang__trigger {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  font: inherit;
+  font-size: 15px;
+  color: #161f48;
+  background: rgb(255, 255, 255);
+  border: unset;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color .2s;
+}
+.lang__current { font-weight: 600; font-size: 12px; font-family: "Inter", sans-serif; text-transform: uppercase; }
+.lang__trigger:hover { background: rgba(255, 255, 255, .18); }
+.lang__trigger[aria-expanded="true"] .chev { transform: rotate(180deg); }
+
+.lang__menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  inset-inline-end: 0;          /* flips automatically in Arabic */
+  min-width: 170px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #ffffff;
+  border: 1px solid rgba(189, 202, 238, .25);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, .25);
+}
+.lang__menu[hidden] { display: none; }
+
+.lang__menu a {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 12px;
+  font-size: 15px;
+  color: #161f48;
+  text-decoration: none;
+  border-radius: 8px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+.lang__menu a:hover { background: rgba(255, 255, 255, .1); }
+.lang__menu a[aria-current="true"] { color: #161f48; font-weight: 600; }
+.lang__menu a[aria-current="true"]::after { content: "✓"; }
+
+.lang__trigger:focus-visible,
+.lang__menu a:focus-visible { outline: 2px solid #bdcaee; outline-offset: 2px; }
+
+@media (max-width: 809px) {
+  .nav__actions { gap: 14px; }
+}
