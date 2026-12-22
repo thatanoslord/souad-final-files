@@ -2,22 +2,22 @@
 <html lang="en" dir="ltr"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title> Criminal misdemeanor cases </title>
+    <title> Attorney Souad Benrahi </title>
     <link rel="stylesheet" href="../css/navbar.css">
     <link rel="stylesheet" href="../css/footer.css">
-    <link rel="stylesheet" href="../css/faq.css">
+    <link rel="stylesheet" href="../css/index.css">
     <link rel="stylesheet" href="../css/cta.css">
     <link rel="stylesheet" href="../css/steps.css">
-    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/contact.css">
+    <link rel="stylesheet" href="../css/faq.css">
     <link rel="stylesheet" href="../css/language-switcher.css">
-
-    
+    <link rel="stylesheet" href="/css/language-switcher.css">
 
     <!-- ===== FAQ SECTION — paste into a WordPress "Custom HTML" widget ===== -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
-    
+   
 
     <!-- KEEP YOUR EXISTING <section class="lw-faq" id="faq"> ... </section> AND <script> HERE, UNCHANGED -->
     <!-- button -->
@@ -193,9 +193,309 @@
       }
     </style>
 
+    <!-- attorneys -->
+
+    <style>
+      .lxt {
+        container-type: inline-size;
+        width: 100%;
+        margin: 0 auto;
+        background: #f6f3ef;
+        color: #152837;
+        font-family: "DM Sans", sans-serif;
+        text-align: center;
+      }
+      .lxt *,
+      .lxt *::before,
+      .lxt *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      /* --u is 1px at 1400px wide and shrinks with the section */
+      .lxt-wrap {
+        --u: min(1px, 100cqw / 1400);
+        padding: calc(117 * var(--u)) 0 calc(110 * var(--u));
+      }
+      .lxt-kicker {
+        color: #bf9456;
+        font-size: calc(21.6 * var(--u));
+        line-height: calc(30 * var(--u));
+      }
+      .lxt h2 {
+        color: inherit;
+        font:
+          500 calc(46.3 * var(--u)) / calc(60 * var(--u)) "Playfair Display",
+          serif;
+        margin-top: calc(4 * var(--u));
+      }
+      .lxt h2 em {
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-thickness: max(1px, calc(2 * var(--u)));
+        text-underline-offset: calc(10 * var(--u));
+        text-decoration-skip-ink: none;
+      }
+      .lxt-grid {
+        display: grid;
+        grid-template-columns: repeat(4, calc(297 * var(--u)));
+        gap: calc(32 * var(--u));
+        justify-content: center;
+        margin-top: calc(66 * var(--u)) !important;
+      }
+      .lxt-card {
+        background: #fff;
+        height: calc(432 * var(--u));
+        padding: calc(42 * var(--u)) calc(42 * var(--u)) 0 !important;
+        border-radius: calc(6 * var(--u));
+        box-shadow: 0 calc(14 * var(--u)) calc(45 * var(--u))
+          rgba(60, 45, 25, 0.08);
+        transition: transform 0.25s;
+      }
+      .lxt-card:hover {
+        transform: translateY(-6px);
+      }
+      .lxt-card img {
+        display: block;
+        margin: 0 auto !important;
+        width: calc(162 * var(--u));
+        height: calc(162 * var(--u));
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .lxt-card h3 {
+        color: inherit;
+        margin-top: calc(20 * var(--u));
+        font:
+          700 calc(19.8 * var(--u)) / calc(30 * var(--u)) "Playfair Display",
+          serif;
+      }
+      .lxt-card p {
+        margin-top: calc(7 * var(--u));
+        color: #8b9298;
+        font-size: calc(18.4 * var(--u));
+        line-height: calc(30 * var(--u));
+      }
+      .lxt-card p a {
+        color: #152837;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: calc(5 * var(--u));
+      }
+      .lxt-social {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: calc(26 * var(--u));
+        border-top: 1px solid #ebe9e6;
+        margin-top: calc(27 * var(--u)) !important;
+        padding-top: calc(28 * var(--u)) !important;
+      }
+      .lxt-social a {
+        display: grid;
+        place-items: center;
+        width: calc(21 * var(--u));
+        height: calc(21 * var(--u));
+        color: #152837;
+      }
+      .lxt-social svg {
+        width: calc(19 * var(--u));
+        height: calc(19 * var(--u));
+      }
+      .lxt a:hover {
+        color: #b98d3e;
+      }
+      .lxt a:focus-visible {
+        outline: 2px solid #b98d3e;
+        outline-offset: 3px;
+      }
+
+      @container (max-width: 1000px) {
+        .lxt-wrap {
+          --u: 1px;
+          padding: 64px 20px;
+        }
+        .lxt h2 {
+          font-size: clamp(32px, 7cqw, 48px);
+          line-height: 1.25;
+        }
+        .lxt-grid {
+          grid-template-columns: repeat(2, minmax(0, 297px));
+          gap: 24px;
+          margin-top: 44px !important;
+        }
+        .lxt-card {
+          height: auto;
+          padding: 36px 20px 30px !important;
+        }
+      }
+      @container (max-width: 560px) {
+        .lxt-grid {
+          grid-template-columns: minmax(0, 320px);
+        }
+      }
+    </style>
+
+    <!-- quote -->
+    <style>
+      .lxq {
+        container-type: inline-size;
+        width: 100%;
+        margin: 0 auto;
+        background: linear-gradient(to bottom, #f6f3ef 50%, #fff 50%);
+      }
+      .lxq *,
+      .lxq *::before,
+      .lxq *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      /* --u is 1px at 1400px wide and shrinks with the section */
+      .lxq-wrap {
+        --u: min(1px, 100cqw / 1400);
+        padding: calc(87 * var(--u)) 0;
+      }
+      .lxq-card {
+        position: relative;
+        overflow: hidden;
+        isolation: isolate;
+        margin: 0 auto;
+        width: calc(1284 * var(--u));
+        height: calc(528 * var(--u));
+        border-radius: calc(6 * var(--u));
+        background: #161f48;
+        color: #fff;
+      }
+      .lxq-ring {
+        position: absolute;
+        z-index: 0;
+        border-radius: 50%;
+        left: calc(681 * var(--u));
+        top: calc(-130 * var(--u));
+        width: calc(536 * var(--u));
+        height: calc(536 * var(--u));
+        border: calc(75 * var(--u)) solid rgba(255, 255, 255, 0.028);
+      }
+      .lxq-man {
+        position: absolute;
+        z-index: 1;
+        display: block;
+        left: calc(625 * var(--u));
+        bottom: 0;
+        width: calc(620 * var(--u));
+        height: auto;
+      }
+      .lxq-word {
+        position: absolute;
+        z-index: 2;
+        pointer-events: none;
+        user-select: none;
+        white-space: nowrap;
+        left: calc(108 * var(--u));
+        top: calc(378 * var(--u));
+        font:
+          italic 700 calc(195 * var(--u)) / calc(200 * var(--u))
+            "Playfair Display",
+          serif;
+        color: rgba(255, 255, 255, 0.09);
+      }
+      .lxq-body {
+        position: absolute;
+        z-index: 3;
+        left: calc(128 * var(--u));
+        top: calc(101 * var(--u));
+      }
+      .lxq-mark {
+        display: block;
+        width: calc(49 * var(--u));
+        height: calc(38 * var(--u));
+        margin-left: calc(7 * var(--u)) !important;
+        fill: #b98d3e;
+      }
+      .lxq-body blockquote {
+        margin-top: calc(26 * var(--u)) !important;
+        border: 0;
+        font:
+          normal 500 calc(29 * var(--u)) / calc(43.3 * var(--u))
+            "Playfair Display",
+          serif;
+        white-space: nowrap;
+        color: #fff;
+      }
+      .lxq-body em {
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-thickness: max(1px, calc(2 * var(--u)));
+        text-underline-offset: calc(6 * var(--u));
+        text-decoration-skip-ink: none;
+      }
+      .lxq-author {
+        margin-top: calc(34 * var(--u)) !important;
+        font:
+          700 calc(16 * var(--u)) / calc(22 * var(--u)) "DM Sans",
+          sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #b98d3e;
+      }
+
+      @container (max-width: 800px) {
+        .lxq-wrap {
+          --u: 1px;
+          padding: 40px 16px;
+        }
+        .lxq-card {
+          width: 100%;
+          max-width: 520px;
+          height: auto;
+          display: flex;
+          flex-direction: column;
+        }
+        .lxq-body {
+          position: relative;
+          left: auto;
+          top: auto;
+          padding: 28px 28px 96px !important;
+        }
+        .lxq-body blockquote {
+          white-space: normal;
+          font-size: clamp(22px, 6.6cqw, 29px);
+          line-height: 1.45;
+        }
+        .lxq-body blockquote br {
+          display: none;
+        }
+        .lxq-man {
+          position: relative;
+          left: auto;
+          bottom: auto;
+          width: 100%;
+          -webkit-mask-image: linear-gradient(#000 82%, transparent);
+          mask-image: linear-gradient(#000 82%, transparent);
+        }
+        .lxq-ring {
+          left: 50%;
+          top: auto;
+          bottom: -40px;
+          transform: translateX(-50%);
+        }
+        .lxq-word {
+          left: 50%;
+          top: auto;
+          bottom: -30px;
+          transform: translateX(-50%);
+          font-size: 30cqw;
+        }
+      }
+    </style>
+
+
+    
   </head>
- <body>
-     <header class="nav" id="nav">
+  <body>
+
+    <header class="nav" id="nav">
       <div class="nav__bar">
         <div class="nav__top">
           <a href="./" class="nav__logo">
@@ -204,7 +504,7 @@
           </a>
 
           <nav class="nav__links" aria-label="Main">
-            <a href="./">Accueil</a>
+            <a href="./"> Home </a>
             <a href="../about.html"> À propos </a>
 
             <div class="nav__dropdown" id="services">
@@ -244,9 +544,7 @@
               </ul>
             </div>
           
-            <a href="https://wa.me/212648851604" class="nav__cta" target="_blank" rel="noopener noreferrer" aria-label="Nous contacter sur WhatsApp">
-  Discutons
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <a href="https://wa.me/212648851604" class="nav__cta" target="_blank" rel="noopener noreferrer" aria-label="Nous contacter sur WhatsApp"> Let's talk <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <path d="M7 17 17 7M8 7h9v9"></path>
   </svg>
 </a>
@@ -259,7 +557,7 @@
 
         <!-- Mobile menu -->
         <div class="nav__mobile" id="mobileMenu">
-          <a href="/">Acceuil</a>
+          <a href="/"> Home </a>
           <a href="../about.html"> À propos </a>
           <div class="m-services">
             <button class="m-services__btn" id="mServicesBtn" aria-expanded="false"> Services <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -283,70 +581,357 @@
       </div>
     </header>
 
-  <!-- 1. Hero -->
-  <section class="sf sf-hero" style="background-image: url('assets/image/social_law_bg.png');">
-    <div class="sf-wrap">
-      <div class="sf-hero-text sf-reveal">
-        <p class="sf-crumb"><a href="#">Accueil</a> / <a href="#"> Services </a> / Affaires correctionnelles</p>
-        <h1>Affaires correctionnelles</h1>
-        <p class="sf-lead">Une assistance juridique en matière pénale pour les personnes poursuivies devant les juridictions correctionnelles et les victimes d’infractions : préparation de la défense, suivi de la procédure, audience et voies de recours, dans le respect du droit marocain.</p>
-        <a class="sf-btn" href="#"> Book an appointment </a>
-      </div>
-    </div>
-  </section>
+    <!-- hero -->
+    <section class="hero" id="home">
+      <!-- ===== STATS + PARAGRAPH ===== -->
+      <div class="stats">
+        <div class="stats__counters">
+          <div class="stat">
+            <div class="metric">
+              <span class="metric__value" data-target="95" data-duration="1800">0</span><span class="metric__symbol">%</span>
+            </div>
+            <h3> Client commitment </h3>
+          </div>
 
-  <!-- 2. À vos côtés -->
-  <section class="sf sf-about">
-    <div class="sf-wrap sf-columns">
-      <div class="sf-main sf-reveal">
-        <h2>À vos côtés à chaque étape <em>de la procédure pénale.</em></h2>
-        <p>Nous vous conseillons et vous assistons dans les affaires correctionnelles, que vous soyez mis en cause, prévenu ou victime d’une infraction. De l’analyse des faits et des pièces du dossier à la préparation de l’audience, nous veillons au respect des droits de la défense, des garanties procédurales et des intérêts de chaque client. Notre accompagnement s’inscrit dans le cadre du Code pénal marocain et du Code de procédure pénale, notamment tel que modifié par la loi n° 03-23.</p>
-        <!-- Replace with your photo -->
-        <img class="sf-photo" src="../assets/image/social_law_discuss.png" alt="Accompagnement juridique en matière correctionnelle au Maroc">
-      </div>
-      <aside class="sf-aside sf-reveal">
-        <h2>Nos autres services</h2>
-        <a href="../droit_de_la_famille.html"> Family law </a>
-        <a href="../droit_social.html"> Social law </a>
-        <a href="../droit_civil.html"> Civil law </a>
-        <a href="../Contentieux_administratif.html"> Administrative litigation </a>
-        <a href="../droit_commercial.html"> Commercial law </a>
-      </aside>
-    </div>
-  </section>
+          <div class="stat">
+            <div class="metric">
+              <span class="metric__value" data-target="1200" data-duration="2200">0</span><span class="metric__symbol">+</span>
+            </div>
+            <h3> Cases handled </h3>
+          </div>
+        </div>
 
-  <!-- 3. Nos interventions -->
-  <section class="sf sf-services">
-    <div class="sf-wrap">
-      <h2 class="sf-reveal">Nos <em>domaines d’intervention</em></h2>
-      <div class="sf-grid">
-      <article class="sf-card sf-reveal">
-        <h3>Assistance dès l’enquête</h3>
-        <p>Conseil dès les premiers actes de la procédure : convocation, audition, enquête préliminaire et mesures de garde à vue, dans le respect des droits reconnus par la loi.</p>
-      </article>
-      <article class="sf-card sf-reveal">
-        <h3>Défense devant le tribunal correctionnel</h3>
-        <p>Préparation de la défense, étude des procès-verbaux et des éléments du dossier, analyse des qualifications retenues et représentation lors des audiences correctionnelles.</p>
-      </article>
-      <article class="sf-card sf-reveal">
-        <h3>Infractions contre les personnes</h3>
-        <p>Assistance dans les dossiers portant notamment sur les violences, menaces, atteintes à l’intégrité physique ou autres infractions relevant de la compétence correctionnelle.</p>
-      </article>
-      <article class="sf-card sf-reveal">
-        <h3>Infractions contre les biens</h3>
-        <p>Accompagnement dans les affaires relatives notamment au vol, à l’abus de confiance, à l’escroquerie, à la dégradation ou à d’autres atteintes aux biens, selon la qualification juridique applicable.</p>
-      </article>
-      <article class="sf-card sf-reveal">
-        <h3>Assistance des victimes et parties civiles</h3>
-        <p>Conseil aux victimes d’infractions pour préparer leur dossier, faire valoir leurs droits et, lorsque les conditions légales sont réunies, solliciter la réparation de leur préjudice.</p>
-      </article>
-      <article class="sf-card sf-reveal">
-        <h3>Voies de recours et suites du jugement</h3>
-        <p>Information et assistance concernant les voies de recours ouvertes, leurs conditions et délais, ainsi que les suites procédurales du jugement et les modalités d’exécution applicables.</p>
-      </article>
+        <p class="stats__text"> Strategic legal support that turns your challenges into practical, lasting solutions. </p>
+      </div>
+
+      <!-- ===== HERO BOTTOM ===== -->
+      <div class="hb">
+        <div class="hb__inner">
+          <h1 class="hb__title">
+            <span> Legal </span>
+            <span> excellence </span>
+            <span> serving your </span>
+            <span> ambitions. </span>
+          </h1>
+
+          <div class="hb__side">
+            <a class="hb__btn" href="#contact"> Book an appointment <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M3 10h13M11 4.5 16.5 10 11 15.5"></path>
+              </svg>
+            </a>
+
+            <div class="hb__rule" aria-hidden="true"></div>
+
+            <div class="hb__meta">
+              <svg class="hb__globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3Z"></path>
+              </svg>
+              <p class="hb__since"> Your trusted legal partner </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about section -->
+
+    <section class="lx-about">
+      <div class="lx-stage">
+        <div class="lx-media">
+          <img class="lx-photo" src="../assets/image/lawyer.jpg" width="500" height="634" alt="Lawyer reviewing documents at his desk">
+          <div class="lx-badge">
+            <strong>18</strong><span> years <br> of experience </span>
+          </div>
+        </div>
+
+        <div class="lx-content">
+          <svg class="lx-icon" viewBox="0 0 66 60" fill="none" stroke="#c29a55" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 17 33 1l31 16v4H2zM4 59h58v-4H4zM8 55v-4h50v4"></path>
+            <circle cx="33" cy="11.5" r="5"></circle>
+            <circle cx="33" cy="11.5" r="1.3"></circle>
+            <path d="M9 21h12v4H9zM27 21h12v4H27zM45 21h12v4H45zM12 25v22M18 25v22M30 25v22M36 25v22M48 25v22M54 25v22M9 47h12v4H9zM27 47h12v4H27zM45 47h12v4H45z"></path>
+          </svg>
+
+          <h2>By your side to defend<br>your rights <em>and protect your interests.</em></h2>
+
+          <p class="lx-text"> We support you with rigour and commitment in your legal matters, offering advice suited to your situation and practical solutions at every step. </p>
+
+          <ul class="lx-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"></path>
+                <path d="m8 11 4 4L22 4"></path></svg> Comprehensive expertise in company law and commercial law. </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"></path>
+                <path d="m8 11 4 4L22 4"></path></svg> Effective legal solutions tailored to what is at stake for you. </li>
+          </ul>
+
+          <div class="lx-actions">
+            <a href="/contact" class="cpoc-button">
+              <span class="cpoc-button__text">
+                <span class="cpoc-button__current"> Let's discuss your situation </span>
+
+                <span class="cpoc-button__hover"> Let's discuss your situation </span>
+              </span>
+
+              <span class="cpoc-button__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle class="cpoc-button__circle" cx="12" cy="12" r="10"></circle>
+
+                  <path class="cpoc-button__arrow" d="M7.5 16.5L16.5 7.5 M16.5 7.5H10.5 M16.5 7.5V13.5"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- services section -->
+
+    <div class="services-accordion">
+  <div class="services-accordion-header">
+    <h2 class="services-accordion-title"> Our Services </h2>
+
+    <p class="services-accordion-subtitle"> Our firm supports you across a wide range of legal fields. From the first consultation to the resolution of your case, we guide you through every stage of the process. </p>
+  </div>
+
+  <!-- 01: DROIT DE LA FAMILLE -->
+  <div class="service-card is-open">
+    <button class="service-header" type="button" aria-expanded="true">
+      <span class="service-number">01</span>
+      <span class="service-main">
+        <span class="service-title"> Family law </span>
+        <span class="service-tags">
+          <span class="service-tag"> Divorce </span>
+          <span class="service-tag"> Child custody </span>
+          <span class="service-tag"> Maintenance payments </span>
+        </span>
+      </span>
+      <span class="service-toggle">+</span>
+    </button>
+
+    <div class="service-panel">
+      <div class="service-panel-inner">
+        <div class="service-details">
+          <img class="service-image" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Family law" loading="lazy">
+          <div class="service-description">
+            <p> We advise and assist you in family matters, protecting your rights and defending your interests at every stage of the proceedings. </p>
+            <a href="../droit_de_la_famille.html" class="cpoc-button">
+              <span class="cpoc-button__text">
+                <span class="cpoc-button__current"> Learn more </span>
+                <span class="cpoc-button__hover"> Learn more </span>
+              </span>
+              <span class="cpoc-button__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle class="cpoc-button__circle" cx="12" cy="12" r="10"></circle>
+                  <path class="cpoc-button__arrow" d="M7.5 16.5L16.5 7.5 M16.5 7.5H10.5 M16.5 7.5V13.5"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
       </div>
     </div>
-  </section>
+  </div>
+
+  <!-- 02: DROIT SOCIAL -->
+  <div class="service-card">
+    <button class="service-header" type="button" aria-expanded="false">
+      <span class="service-number">02</span>
+      <span class="service-main">
+        <span class="service-title"> Social law </span>
+        <span class="service-tags">
+          <span class="service-tag"> Employment law </span>
+          <span class="service-tag"> Workplace disputes </span>
+          <span class="service-tag"> Employer-employee relations </span>
+        </span>
+      </span>
+      <span class="service-toggle">+</span>
+    </button>
+
+    <div class="service-panel">
+      <div class="service-panel-inner">
+        <div class="service-details">
+          <img class="service-image" src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Droit social et relations de travail" loading="lazy">
+          <div class="service-description">
+            <p> We support you with employment relationships, professional obligations and the resolution of disputes between employers and employees. </p>
+            <a href="../droit_social.html" class="cpoc-button">
+              <span class="cpoc-button__text">
+                <span class="cpoc-button__current"> Learn more </span>
+                <span class="cpoc-button__hover"> Learn more </span>
+              </span>
+              <span class="cpoc-button__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle class="cpoc-button__circle" cx="12" cy="12" r="10"></circle>
+                  <path class="cpoc-button__arrow" d="M7.5 16.5L16.5 7.5 M16.5 7.5H10.5 M16.5 7.5V13.5"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 03: DROIT CIVIL -->
+  <div class="service-card">
+    <button class="service-header" type="button" aria-expanded="false">
+      <span class="service-number">03</span>
+      <span class="service-main">
+        <span class="service-title"> Civil law </span>
+        <span class="service-tags">
+          <span class="service-tag"> Civil liability </span>
+          <span class="service-tag"> Contracts </span>
+          <span class="service-tag"> Litigation </span>
+        </span>
+      </span>
+      <span class="service-toggle">+</span>
+    </button>
+
+    <div class="service-panel">
+      <div class="service-panel-inner">
+        <div class="service-details">
+          <img class="service-image" src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Civil law" loading="lazy">
+          <div class="service-description">
+            <p> We act in civil disputes and disagreements between individuals, with a rigorous approach to defending your rights and finding suitable solutions. </p>
+            <a href="../droit_civil.html" class="cpoc-button">
+              <span class="cpoc-button__text">
+                <span class="cpoc-button__current"> Learn more </span>
+                <span class="cpoc-button__hover"> Learn more </span>
+              </span>
+              <span class="cpoc-button__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle class="cpoc-button__circle" cx="12" cy="12" r="10"></circle>
+                  <path class="cpoc-button__arrow" d="M7.5 16.5L16.5 7.5 M16.5 7.5H10.5 M16.5 7.5V13.5"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 04: CONTENTIEUX ADMINISTRATIF -->
+  <div class="service-card">
+    <button class="service-header" type="button" aria-expanded="false">
+      <span class="service-number">04</span>
+      <span class="service-main">
+        <span class="service-title"> Administrative litigation </span>
+        <span class="service-tags">
+          <span class="service-tag"> Administrative law </span>
+          <span class="service-tag"> Appeals </span>
+          <span class="service-tag"> Administrative disputes </span>
+        </span>
+      </span>
+      <span class="service-toggle">+</span>
+    </button>
+
+    <div class="service-panel">
+      <div class="service-panel-inner">
+        <div class="service-details">
+          <img class="service-image" src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Administrative litigation" loading="lazy">
+          <div class="service-description">
+            <p> We assist you with applications and appeals to public authorities and help you defend your interests against administrative decisions. </p>
+            <a href="../contentieux_administratif.html" class="cpoc-button">
+              <span class="cpoc-button__text">
+                <span class="cpoc-button__current"> Learn more </span>
+                <span class="cpoc-button__hover"> Learn more </span>
+              </span>
+              <span class="cpoc-button__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle class="cpoc-button__circle" cx="12" cy="12" r="10"></circle>
+                  <path class="cpoc-button__arrow" d="M7.5 16.5L16.5 7.5 M16.5 7.5H10.5 M16.5 7.5V13.5"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 05: AFFAIRES CORRECTIONNELLES -->
+  <div class="service-card">
+    <button class="service-header" type="button" aria-expanded="false">
+      <span class="service-number">05</span>
+      <span class="service-main">
+        <span class="service-title"> Criminal misdemeanor cases </span>
+        <span class="service-tags">
+          <span class="service-tag"> Criminal defence </span>
+          <span class="service-tag"> Court proceedings </span>
+          <span class="service-tag"> Legal assistance </span>
+        </span>
+      </span>
+      <span class="service-toggle">+</span>
+    </button>
+
+    <div class="service-panel">
+      <div class="service-panel-inner">
+        <div class="service-details">
+          <img class="service-image" src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Affaires correctionnelles et défense pénale" loading="lazy">
+          <div class="service-description">
+            <p> We represent and defend you in criminal misdemeanor cases, ensuring your rights are respected at every stage of the criminal proceedings. </p>
+            <a href="../les_affaires_correctionnelles.html" class="cpoc-button">
+              <span class="cpoc-button__text">
+                <span class="cpoc-button__current"> Learn more </span>
+                <span class="cpoc-button__hover"> Learn more </span>
+              </span>
+              <span class="cpoc-button__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle class="cpoc-button__circle" cx="12" cy="12" r="10"></circle>
+                  <path class="cpoc-button__arrow" d="M7.5 16.5L16.5 7.5 M16.5 7.5H10.5 M16.5 7.5V13.5"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 06: DROIT COMMERCIAL -->
+  <div class="service-card">
+    <button class="service-header" type="button" aria-expanded="false">
+      <span class="service-number">06</span>
+      <span class="service-main">
+        <span class="service-title"> Commercial law </span>
+        <span class="service-tags">
+          <span class="service-tag"> Commercial contracts </span>
+          <span class="service-tag"> Commercial disputes </span>
+          <span class="service-tag"> Business advice </span>
+        </span>
+      </span>
+      <span class="service-toggle">+</span>
+    </button>
+
+    <div class="service-panel">
+      <div class="service-panel-inner">
+        <div class="service-details">
+          <img class="service-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Droit commercial et conseil aux entreprises" loading="lazy">
+          <div class="service-description">
+            <p> We support businesses and professionals in their commercial relationships, the drafting and performance of contracts and the resolution of disputes. </p>
+            <a href="../droit_commercial.html" class="cpoc-button">
+              <span class="cpoc-button__text">
+                <span class="cpoc-button__current"> Learn more </span>
+                <span class="cpoc-button__hover"> Learn more </span>
+              </span>
+              <span class="cpoc-button__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle class="cpoc-button__circle" cx="12" cy="12" r="10"></circle>
+                  <path class="cpoc-button__arrow" d="M7.5 16.5L16.5 7.5 M16.5 7.5H10.5 M16.5 7.5V13.5"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
 
     <!-- process section -->
 
@@ -362,9 +947,7 @@
               <span class="step__line" aria-hidden="true"></span>
             </div>
             <h3 class="step__title"> Contact </h3>
-            <p class="step__text">
-              Un premier échange pour exposer votre situation, préciser l’urgence éventuelle et convenir d’un rendez-vous confidentiel.
-            </p>
+            <p class="step__text"> A call or WhatsApp message to briefly explain your matter and arrange an appointment. </p>
           </li>
 
           <li class="step">
@@ -373,9 +956,7 @@
               <span class="step__line" aria-hidden="true"></span>
             </div>
             <h3 class="step__title"> Consultation </h3>
-            <p class="step__text">
-              Analyse des convocations, procès-verbaux, décisions, pièces et éléments disponibles, puis explication des options juridiques et des honoraires.
-            </p>
+            <p class="step__text"> At the office: review of documents, possible solutions and a clear explanation of fees. </p>
           </li>
 
           <li class="step">
@@ -384,9 +965,7 @@
               <span class="step__line" aria-hidden="true"></span>
             </div>
             <h3 class="step__title"> Proceedings </h3>
-            <p class="step__text">
-              Élaboration de la stratégie de défense ou d’accompagnement de la victime, préparation des actes utiles et assistance aux différentes étapes de la procédure.
-            </p>
+            <p class="step__text"> Drafting of petitions and submissions, oral argument and representation in court. </p>
           </li>
 
           <li class="step">
@@ -394,11 +973,268 @@
               <span class="step__num">4</span>
             </div>
             <h3 class="step__title"> Follow-up </h3>
-            <p class="step__text">
-              Vous êtes tenu(e) informé(e) de l’évolution du dossier, des audiences, des décisions rendues et des suites à envisager.
-            </p>
+            <p class="step__text"> We keep you informed of your case through to judgment and its enforcement. </p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- attorneys -->
+    <section class="lxt">
+      <svg xmlns="http://www.w3.org/2000/svg" style="display: none">
+        <symbol id="lxt-fb" viewBox="0 0 320 512">
+          <path fill="currentColor" d="M279 288l14-93h-89v-60c0-25 12-50 52-50h40V6S260 0 225 0c-73 0-121 44-121 125v70H23v93h81v224h100V288z"></path>
+        </symbol>
+        <symbol id="lxt-dr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M8.5 2.6c4 4.800 6.500 11 7.500 18.500M19.100 5.100C16 9 9.500 10.700 2.200 10.500M21.800 13c-6-1.500-13 .5-16.500 6.500"></path>
+        </symbol>
+        <symbol id="lxt-x" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M18.900 1.200h3.700l-8 9.100 9.400 12.500h-7.400l-5.800-7.600-6.600 7.600H.5l8.600-9.800L0 1.200h7.600l5.200 6.900zm-1.300 19.400h2L6.500 3.200H4.300z"></path>
+        </symbol>
+        <symbol id="lxt-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.100">
+          <rect x="2.500" y="2.500" width="19" height="19" rx="5.500"></rect>
+          <circle cx="12" cy="12" r="4.300"></circle>
+          <circle cx="17.400" cy="6.600" r=".7" fill="currentColor"></circle>
+        </symbol>
+      </svg>
+      <div class="lxt-wrap">
+        <p class="lxt-kicker"> Qualified our experts </p>
+        <h2>Meet our <em>attorneys</em></h2>
+        <div class="lxt-grid">
+          <article class="lxt-card">
+            <img src="https://images.unsplash.com/photo-1662104935762-707db0439ecd?q=80&amp;w=1170&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" width="163" height="163" alt="Evan Thomson">
+            <h3>Evan Thomson</h3>
+            <p>I'm Evan, Expert in<br><a href="#">criminal</a> lawyer.</p>
+            <ul class="lxt-social">
+              <li>
+                <a href="#" aria-label="Facebook"><svg><use href="#lxt-fb"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Dribbble">
+                  <svg><use href="#lxt-dr"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="X"><svg><use href="#lxt-x"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Instagram"><svg><use href="#lxt-ig"></use></svg>
+                </a>
+              </li>
+            </ul>
+          </article>
+          <article class="lxt-card">
+            <img src="https://images.unsplash.com/photo-1662104935541-aa5b6e02886d?q=80&amp;w=1170&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" width="163" height="163" alt="Bryan Johnson">
+            <h3>Bryan Johnson</h3>
+            <p>I'm Bryan, Expert in<br><a href="#">family</a> lawyer.</p>
+            <ul class="lxt-social">
+              <li>
+                <a href="#" aria-label="Facebook"><svg><use href="#lxt-fb"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Dribbble"><svg><use href="#lxt-dr"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="X"><svg><use href="#lxt-x"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Instagram"><svg><use href="#lxt-ig"></use></svg>
+                </a>
+              </li>
+            </ul>
+          </article>
+          <article class="lxt-card">
+            <img src="https://images.unsplash.com/photo-1659128103058-05d3bda8c04f?q=80&amp;w=688&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" width="163" height="163" alt="Jemmy Watson">
+            <h3>Jemmy Watson</h3>
+            <p>I'm Jemmy, Expert in<br><a href="#">corporate</a> lawyer.</p>
+            <ul class="lxt-social">
+              <li>
+                <a href="#" aria-label="Facebook"><svg><use href="#lxt-fb"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Dribbble"><svg><use href="#lxt-dr"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="X"><svg><use href="#lxt-x"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Instagram"><svg><use href="#lxt-ig"></use></svg>
+                </a>
+              </li>
+            </ul>
+          </article>
+          <article class="lxt-card">
+            <img src="https://images.unsplash.com/photo-1627161683077-e34782c24d81?q=80&amp;w=703&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=NHwxMjA3fDA%3D" width="163" height="163" alt="Jeremy Dupont">
+            <h3>Jeremy Dupont</h3>
+            <p>I'm Jeremy, Expert in<br><a href="#">business</a> lawyer.</p>
+            <ul class="lxt-social">
+              <li>
+                <a href="#" aria-label="Facebook"><svg><use href="#lxt-fb"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Dribbble"><svg><use href="#lxt-dr"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="X"><svg><use href="#lxt-x"></use></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#" aria-label="Instagram"><svg><use href="#lxt-ig"></use></svg>
+                </a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- quote -->
+    <section class="lxq">
+      <div class="lxq-wrap">
+        <div class="lxq-card">
+          <div class="lxq-ring" aria-hidden="true"></div>
+          <img class="lxq-man" src="../assets/image/quote-man.png" width="620" height="528" alt="Smiling man in a suit and glasses">
+          <div class="lxq-word" aria-hidden="true"> success </div>
+          <figure class="lxq-body">
+            <svg class="lxq-mark" viewBox="0 0 49 38" aria-hidden="true">
+              <path id="lxq-six" d="M21 0C9 3 0 13 0 25c0 8 4.500 13 11 13 6 0 10.500-4.500 10.500-10.500S17.500 18 12 17.500c-1.500 0-2.500 0-3.500.5C9.500 11 14 6 22 2.500Z"></path>
+              <use href="#lxq-six" x="27"></use>
+            </svg>
+            <blockquote><em>Justice</em> is not only about <br>applying the law, but also defending <br>everyone's rights and dignity.</blockquote>
+            <figcaption class="lxq-author"> The spirit of our commitment </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- booking -->
+    <section class="booking-sec" id="rdv">
+      <div class="bk-wrap">
+        <header class="bk-intro">
+          <span class="bk-kicker"> Appointments </span>
+          <h2> Book your consultation </h2>
+          <p> Choose a day and time slot, then confirm your request with a WhatsApp message. </p>
+        </header>
+
+        <div class="bk" id="bk">
+          <div class="bk-col bk-cal">
+            <div class="bk-head">
+              <button type="button" class="bk-nav" id="bkPrev" aria-label="Previous month">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                  <path d="M14.5 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+              <h3 id="bkMonth" aria-live="polite"></h3>
+              <button type="button" class="bk-nav" id="bkNext" aria-label="Next month">
+                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                  <path d="M9.5 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </div>
+            <div class="bk-dow" id="bkDow" aria-hidden="true"></div>
+            <div class="bk-grid" id="bkGrid" role="group" aria-label="Days of the month"></div>
+            <p class="bk-legend">
+              <span class="dot"></span> Working days, Monday to Friday </p>
+          </div>
+
+          <div class="bk-col bk-slots">
+            <span class="bk-step">01</span>
+            <h4> Available time slots </h4>
+            <p class="bk-day" id="bkDay" aria-live="polite"> Choose a date </p>
+            <div class="slot-group">
+              <span class="slot-lbl"> Morning </span>
+              <div class="slots" id="bkAm"></div>
+            </div>
+            <div class="slot-group">
+              <span class="slot-lbl"> Afternoon </span>
+              <div class="slots" id="bkPm"></div>
+            </div>
+          </div>
+
+          <div class="bk-col bk-side">
+            <span class="bk-step">02</span>
+            <div class="bk-field bk-subj">
+              <label for="bkSubj"> Subject of the appointment </label>
+              <select id="bkSubj">
+                <option value="Family law"> Family law </option>
+                <option value="Social law"> Social law </option>
+                <option value="Civil law"> Civil law </option>
+                <option value="Administrative litigation"> Administrative litigation </option>
+                <option value="Other subject"> Other subject </option>
+              </select>
+            </div>
+            <div class="bk-sum" id="bkSum" aria-live="polite"> Choose a date and time slot. </div>
+            <label class="bk-consent"><input type="checkbox" id="bkOk"><span> I agree to be contacted by the firm about my request. Our exchanges are covered by professional secrecy. </span></label>
+            <button type="button" class="bk-btn" id="bkGo" disabled=""> Confirm via WhatsApp <span aria-hidden="true">↗</span>
+            </button>
+            <p class="bk-note"> The appointment is only final once the firm confirms it. </p>
+            <p class="bk-done" id="bkDone" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- location -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="location-header">
+          <span class="location-eyebrow"> Location </span>
+          <h2> Our office in Agadir </h2>
+          <p> Our law office in Agadir is here to support you with your legal matters. </p>
+        </div>
+        <div class="ct-box rv">
+          <!-- IMAGE HOLDER (left): add your image in the <img> src. Until then the placeholder shows. -->
+          <figure class="ct-photo">
+            <img src="../assets/image/cabinet.webp" alt="Our office in Agadir" loading="lazy">
+            <div class="ct-photo__ph" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <circle cx="9" cy="10" r="1.8"></circle>
+                <path d="m21 16-5.5-5.5L7 19"></path>
+              </svg>
+              <span> Your image here </span>
+            </div>
+          </figure>
+
+          <!-- MAP + INFO (right) -->
+          <div class="ct-map">
+            <!-- Google Maps : Partager > Intégrer une carte > coller le src ici (et l'adresse dans le lien) -->
+            <iframe src="https://www.google.com/maps?q=Agadir&amp;output=embed" loading="lazy" title="Carte – cabinet à Agadir" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <a class="ct-link" href="https://www.google.com/maps?q=Agadir" target="_blank" rel="noopener"> View on Google Maps </a>
+            <div class="ct-info">
+              <h2> Contact us </h2>
+              <p> Our office in Agadir </p>
+              <ul>
+                <li>
+                  <b> Address </b><span> Corner of Al Moukaouama and Al Qadi Ayad boulevards, Résidence Yasmine, Block A, ground floor, No. 6, Agadir </span>
+                </li>
+                <li>
+                  <b> Phone </b><a href="tel:+212000000000" dir="ltr">+212 648 85 16 04</a>
+                </li>
+                <li>
+                  <b> WhatsApp </b><a href="https://wa.me/212648851604" dir="ltr">+212 648 85 16 04</a>
+                </li>
+                <li>
+                  <b> Email </b><a href="mailto:contact@[domaine].ma" dir="ltr">contact@[domaine].ma</a>
+                </li>
+                <li>
+                  <b> Opening hours </b><span> Mon – Fri, 09:00 – 13:00 / 15:00 – 16:30 </span><br><span> We recommend calling or sending a WhatsApp message to arrange an appointment. </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -408,135 +1244,106 @@
   <div class="lw-faq__inner">
     <div class="lw-faq__left">
       <span class="lw-faq__label"> FAQ. </span>
-      <h2 class="lw-faq__title" id="lw-faq-title">
-        Questions fréquentes
-      </h2>
-      <p class="lw-faq__sub">
-        Vous avez une autre question ? Veuillez contacter notre équipe.
-      </p>
-      <a class="lw-faq__cta" href="#contact">Contactez notre équipe</a>
+      <h2 class="lw-faq__title" id="lw-faq-title"> Frequently asked questions </h2>
+      <p class="lw-faq__sub"> Have another question? Please contact our team. </p>
+      <a class="lw-faq__cta" href="#contact"> Contact our team </a>
     </div>
 
     <ul class="lw-faq__list">
       <li class="lw-faq__item is-open">
         <button class="lw-faq__q" type="button" aria-expanded="true" aria-controls="lw-faq-a1" id="lw-faq-q1">
-          <span>Quels sont les horaires du cabinet ?</span>
+          <span> What are the firm's opening hours? </span>
           <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </button>
         <div class="lw-faq__panel" id="lw-faq-a1" role="region" aria-labelledby="lw-faq-q1">
           <div class="lw-faq__panel-inner">
-            <p class="lw-faq__a">
-              Le cabinet reçoit du lundi au vendredi, de 9h00 à 16h30. Il est conseillé d'appeler
-              le 06 48 85 16 04 ou d'écrire sur WhatsApp pour fixer un rendez-vous.
-            </p>
+            <p class="lw-faq__a"> The firm receives clients Monday to Friday, from 9:00 to 16:30. We recommend calling 06 48 85 16 04 or writing on WhatsApp to arrange an appointment. </p>
           </div>
         </div>
       </li>
 
       <li class="lw-faq__item">
         <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a2" id="lw-faq-q2">
-          <span>Où se trouve le cabinet ?</span>
+          <span> Where is the firm located? </span>
           <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </button>
         <div class="lw-faq__panel" id="lw-faq-a2" role="region" aria-labelledby="lw-faq-q2">
           <div class="lw-faq__panel-inner">
-            <p class="lw-faq__a">
-              Résidence Yasmine, Bloc A, rez-de-chaussée, n° 6, à l'angle du boulevard
-              Al Moukaouama et du boulevard Al Qadi Ayad, à Agadir. La carte se trouve en bas
-              de cette page.
-            </p>
+            <p class="lw-faq__a"> Résidence Yasmine, Block A, ground floor, No. 6, at the corner of Boulevard Al Moukaouama and Boulevard Al Qadi Ayad, in Agadir. The map is at the bottom of this page. </p>
           </div>
         </div>
       </li>
 
       <li class="lw-faq__item">
         <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a3" id="lw-faq-q3">
-          <span>Quels types de dossiers traitez-vous ?</span>
+          <span> What types of cases do you handle? </span>
           <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </button>
         <div class="lw-faq__panel" id="lw-faq-a3" role="region" aria-labelledby="lw-faq-q3">
           <div class="lw-faq__panel-inner">
-            <p class="lw-faq__a">
-              Le cabinet intervient notamment en droit de la famille, droit du travail, droit
-              immobilier, droit des affaires et droit pénal. Contactez-nous pour nous présenter
-              votre situation : nous vous dirons si nous pouvons vous accompagner.
-            </p>
+            <p class="lw-faq__a"> The firm mainly handles family law, employment law, real estate law, business law and criminal law. Contact us to describe your situation and we will tell you whether we can assist you. </p>
           </div>
         </div>
       </li>
 
       <li class="lw-faq__item">
         <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a4" id="lw-faq-q4">
-          <span>Combien de temps dure une procédure de divorce ?</span>
+          <span> How long does a divorce procedure take? </span>
           <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </button>
         <div class="lw-faq__panel" id="lw-faq-a4" role="region" aria-labelledby="lw-faq-q4">
           <div class="lw-faq__panel-inner">
-            <p class="lw-faq__a">
-              Cela dépend du type de divorce, de la présence d'enfants et des tentatives de
-              conciliation imposées par le tribunal. Lors de la consultation, nous vous expliquons
-              la procédure adaptée à votre situation et les délais à prévoir.
-            </p>
+            <p class="lw-faq__a"> It depends on the type of divorce, whether children are involved and the reconciliation attempts required by the court. During the consultation, we explain the procedure that applies to your situation and the expected timeframes. </p>
           </div>
         </div>
       </li>
 
       <li class="lw-faq__item">
         <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a5" id="lw-faq-q5">
-          <span>J'ai été licencié(e) : que faire ?</span>
+          <span> I have been dismissed: what should I do? </span>
           <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </button>
         <div class="lw-faq__panel" id="lw-faq-a5" role="region" aria-labelledby="lw-faq-q5">
           <div class="lw-faq__panel-inner">
-            <p class="lw-faq__a">
-              Conservez tous vos documents (contrat, bulletins de paie, certificat de travail,
-              courriers) et contactez le cabinet rapidement, car certains délais sont courts.
-              Nous examinerons le caractère abusif du licenciement et les indemnités dues.
-            </p>
+            <p class="lw-faq__a"> Keep all your documents (contract, payslips, employment certificate, letters) and contact the firm quickly, as some deadlines are short. We will examine whether the dismissal was abusive and what compensation is due. </p>
           </div>
         </div>
       </li>
 
       <li class="lw-faq__item">
         <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a6" id="lw-faq-q6">
-          <span>Que dois-je apporter au premier rendez-vous ?</span>
+          <span> What should I bring to the first appointment? </span>
           <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </button>
         <div class="lw-faq__panel" id="lw-faq-a6" role="region" aria-labelledby="lw-faq-q6">
           <div class="lw-faq__panel-inner">
-            <p class="lw-faq__a">
-              Votre CIN et tous les documents liés à l'affaire : contrats, jugements antérieurs,
-              actes, courriers ou attestations. Nous verrons ensemble ce qui manque.
-            </p>
+            <p class="lw-faq__a"> Your national ID card and all documents related to the case: contracts, previous judgments, deeds, letters or certificates. We will review together what is missing. </p>
           </div>
         </div>
       </li>
 
       <li class="lw-faq__item">
         <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a7" id="lw-faq-q7">
-          <span>Comment sont fixés les honoraires ?</span>
+          <span> How are fees determined? </span>
           <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
             <path d="m6 9 6 6 6-6"></path>
           </svg>
         </button>
         <div class="lw-faq__panel" id="lw-faq-a7" role="region" aria-labelledby="lw-faq-q7">
           <div class="lw-faq__panel-inner">
-            <p class="lw-faq__a">
-              Selon la nature et la complexité du dossier. Ils sont convenus clairement avant
-              toute démarche, conformément aux règles de la profession d'avocat.
-            </p>
+            <p class="lw-faq__a"> According to the nature and complexity of the case. They are agreed clearly before any step is taken, in accordance with the rules of the legal profession. </p>
           </div>
         </div>
       </li>
@@ -547,15 +1354,11 @@
     <!-- cta -->
     <section class="lw-cta" id="cta" aria-labelledby="lw-cta-title">
   <div class="lw-cta__box">
-    <h2 class="lw-cta__title" id="lw-cta-title">
-      Vous faites face à des difficultés juridiques ? Nous sommes là pour vous aider
-    </h2>
-    <p class="lw-cta__text">
-      Des litiges complexes aux affaires juridiques du quotidien, faites-nous confiance pour vous accompagner.
-    </p>
-    <a class="lw-cta__btn" href="#contact">Commencer</a>
+    <h2 class="lw-cta__title" id="lw-cta-title"> Facing legal difficulties? We are here to help </h2>
+    <p class="lw-cta__text"> From complex disputes to everyday legal matters, trust us to support you. </p>
+    <a class="lw-cta__btn" href="#contact"> Get started </a>
   </div>
-</section>
+    </section>
 
     <!-- footer -->
     <footer class="lw-foot" id="footer">
@@ -574,7 +1377,7 @@
           <nav aria-label="Explore">
             <h3 class="lw-foot__heading"> Explore </h3>
             <ul class="lw-foot__list">
-              <li><a href="./">Accueil</a></li>
+              <li><a href="./"> Home </a></li>
               <li><a href="../about.html"> À propos </a></li>
               <li><a href="../contact.html"> Contact us </a></li>
               <!-- <li><a href="#case-studies">Case Studies</a></li>
@@ -608,7 +1411,9 @@
         </div>
 
         <div class="lw-foot__bottom">
-          <p class="lw-foot__copy"> © 2026 Souad Benrahi. All rights reserved. </p>
+          <p class="lw-foot__copy">
+            © 2026 Souad Benrahi. All rights reserved.
+          </p>
           <ul class="lw-foot__social">
             <li>
               <a href="#" aria-label="Instagram">
@@ -640,32 +1445,11 @@
     </footer>
 
     <script src="../scripts/navbar.js"></script>
+    <script src="../scripts/language-switcher.js"></script>
     <script src="../scripts/index.js"></script>
     <script src="../scripts/faq.js"></script>
     <script src="../scripts/steps.js"></script>
     <script src="../scripts/metrics.js"></script>
-
-    <script>
-        // Fade sections and cards in as they scroll into view
-const items = document.querySelectorAll('.sf-reveal');
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-if ('IntersectionObserver' in window && !reduceMotion) {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.remove('is-hidden');
-      observer.unobserve(entry.target);
-    });
-  }, { threshold: 0.15 });
-
-  items.forEach((item) => {
-    item.classList.add('is-hidden');
-    observer.observe(item);
-  });
-}
-
-    </script>
   
 
 </body></html>
