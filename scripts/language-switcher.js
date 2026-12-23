@@ -14,6 +14,25 @@
     if (a.dataset.lang === current) a.setAttribute('aria-current', 'true');
   });
 
+  // Stay in the current language when clicking any internal link
+  // (menu, logo, breadcrumb, footer, buttons). French keeps its normal links.
+  if (current !== 'fr') {
+    const alias = {
+      '/contact': '/contact.html',
+      '/a-propos': '/about.html',
+      '/contentieux_administratif.html': '/Contentieux_administratif.html'
+    };
+    document.querySelectorAll('a[href]').forEach((a) => {
+      if (a.closest('.lang__menu')) return;
+      const raw = a.getAttribute('href');
+      if (!raw || /^(#|mailto:|tel:|javascript:|[a-z][a-z0-9+.-]*:|\/\/)/i.test(raw)) return;
+      const url  = new URL(raw, `${location.origin}/${current}/`);
+      let path   = url.pathname.replace(/^\/(ar|en)(\/|$)/, '/');
+      path = alias[path.replace(/\/$/, '')] || path;
+      a.setAttribute('href', `/${current}${path}${url.search}${url.hash}`);
+    });
+  }
+
   const setOpen = (open) => {
     menu.hidden = !open;
     trigger.setAttribute('aria-expanded', open);

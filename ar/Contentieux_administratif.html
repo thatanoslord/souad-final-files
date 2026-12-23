@@ -1,0 +1,946 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> المنازعات الإدارية </title>
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/faq.css">
+    <link rel="stylesheet" href="../css/cta.css">
+    <link rel="stylesheet" href="../css/steps.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/language-switcher.css">
+    
+
+    <!-- ===== FAQ SECTION — paste into a WordPress "Custom HTML" widget ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      /* BRAND: navy #161F48 | white #FFFFFF | gold #D2A047 | blue #49609C | light blue #BDCAEE */
+      .lw-faq {
+        --lw-accent: #d2a047;
+        --lw-ink: #161f48;
+        --lw-line: #bdcaee;
+        --lw-open: rgba(189, 202, 238, 0.28);
+        --lw-muted: #49609c;
+
+        box-sizing: border-box;
+        width: 100%;
+        background: #ffffff;
+        color: var(--lw-ink);
+        font-family: "Manrope", "Helvetica Neue", Arial, sans-serif;
+        padding: 140px 5vw 160px;
+      }
+      .lw-faq *,
+      .lw-faq *::before,
+      .lw-faq *::after {
+        box-sizing: border-box;
+      }
+
+      .lw-faq__inner {
+        max-width: 1500px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+        column-gap: 100px;
+        align-items: start;
+      }
+
+      /* ---------- left ---------- */
+      .lw-faq__label {
+        display: inline-block;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.2;
+        color: var(--lw-accent);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+        text-decoration-thickness: 2px;
+      }
+      .lw-faq__title {
+        margin: 36px 0 0;
+        max-width: 8em;
+        font-size: clamp(34px, 4vw, 58px);
+        font-weight: 600;
+        line-height: 1.15;
+        letter-spacing: -0.03em;
+        color: var(--lw-ink);
+      }
+      .lw-faq__sub {
+        margin: 28px 0 0;
+        max-width: 22em;
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--lw-muted);
+      }
+      .lw-faq a.lw-faq__cta,
+      .lw-faq a.lw-faq__cta:visited {
+        display: inline-block;
+        margin-top: 40px;
+        padding: 18px 34px;
+        background: var(--lw-accent);
+        border: 1px solid var(--lw-accent);
+        color: var(--lw-ink);
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1;
+        text-decoration: none;
+        transition:
+          background 0.2s ease,
+          color 0.2s ease,
+          border-color 0.2s ease;
+      }
+      .lw-faq a.lw-faq__cta:hover,
+      .lw-faq a.lw-faq__cta:focus-visible {
+        background: var(--lw-ink);
+        border-color: var(--lw-ink);
+        color: #ffffff;
+        text-decoration: none;
+      }
+      .lw-faq a.lw-faq__cta:focus-visible {
+        border-bottom: 1px solid #161f48;
+        transition: background 0.3s ease;
+        margin-bottom: 5px;
+      }
+
+      /* ---------- accordion ---------- */
+      .lw-faq__list {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+      .lw-faq__item {
+        border-bottom: 1px solid #161f4840;
+        transition: background 0.3s ease;
+      }
+      .lw-faq__item:last-child {
+        border-bottom: 1px solid #161f4840;
+      }
+      .lw-faq__item.is-open {
+        background: #fff;
+      }
+
+      /* beats the theme's [type=button] / button styles, including hover and focus */
+      .lw-faq button.lw-faq__q {
+        -webkit-appearance: none;
+        appearance: none;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        width: 100%;
+        margin: 0;
+        padding: 36px 32px;
+        background: none;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        color: var(--lw-ink);
+        cursor: pointer;
+        font-family: inherit;
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 1.3;
+        letter-spacing: -0.01em;
+        text-align: left;
+        text-transform: none;
+        text-decoration: none;
+        white-space: normal;
+        -webkit-user-select: auto;
+        user-select: auto;
+        transition: color 0.2s ease;
+      }
+      .lw-faq button.lw-faq__q:hover,
+      .lw-faq button.lw-faq__q:focus,
+      .lw-faq button.lw-faq__q:active {
+        background: none;
+        border: 0;
+        box-shadow: none;
+        color: var(--lw-muted);
+        text-decoration: none;
+      }
+      .lw-faq button.lw-faq__q:focus-visible {
+        outline: 2px solid var(--lw-muted);
+        outline-offset: -2px;
+      }
+
+      .lw-faq__icon {
+        flex: none;
+        width: 24px;
+        height: 24px;
+        color: var(--lw-ink);
+        transition:
+          transform 0.3s ease,
+          color 0.2s ease;
+      }
+      .lw-faq button.lw-faq__q:hover .lw-faq__icon {
+        color: #161f48;
+      }
+      .lw-faq__item.is-open .lw-faq__icon {
+        transform: rotate(180deg);
+        color: #161f48;
+      }
+
+      .lw-faq__panel {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition: grid-template-rows 0.35s ease;
+      }
+      .lw-faq__item.is-open .lw-faq__panel {
+        grid-template-rows: 1fr;
+      }
+      .lw-faq__panel-inner {
+        overflow: hidden;
+        min-height: 0;
+      }
+      .lw-faq__a {
+        margin: 0;
+        padding: 0 32px 36px;
+        max-width: 38em;
+        font-size: 17px;
+        font-weight: 500;
+        line-height: 1.7;
+        color: #161f48;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .lw-faq__panel,
+        .lw-faq__icon,
+        .lw-faq a.lw-faq__cta,
+        .lw-faq__item {
+          transition: none;
+        }
+      }
+
+      /* ---------- tablet / mobile ---------- */
+      @media (max-width: 1100px) {
+        .lw-faq__inner {
+          column-gap: 50px;
+        }
+        .lw-faq button.lw-faq__q {
+          font-size: 19px;
+          padding: 28px 22px;
+        }
+        .lw-faq__a {
+          padding: 0 22px 28px;
+          font-size: 16px;
+        }
+      }
+      @media (max-width: 800px) {
+        .lw-faq {
+          padding: 70px 24px 80px;
+        }
+        .lw-faq__inner {
+          grid-template-columns: 1fr;
+          row-gap: 48px;
+        }
+        .lw-faq__title {
+          font-size: 32px;
+          max-width: none;
+          margin-top: 24px;
+        }
+        .lw-faq__sub {
+          font-size: 16px;
+        }
+        .lw-faq a.lw-faq__cta {
+          margin-top: 28px;
+          padding: 16px 26px;
+          font-size: 15px;
+        }
+        .lw-faq button.lw-faq__q {
+          font-size: 17px;
+          padding: 22px 16px;
+        }
+        .lw-faq__a {
+          padding: 0 16px 22px;
+          font-size: 15px;
+        }
+      }
+    </style>
+
+    <!-- KEEP YOUR EXISTING <section class="lw-faq" id="faq"> ... </section> AND <script> HERE, UNCHANGED -->
+    <!-- button -->
+
+    <style>
+      /* =================================
+   REUSABLE BUTTON
+================================= */
+
+      .cpoc-button {
+        width: max-content;
+        min-width: 0;
+        height: 48px;
+        padding: 12px 22px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        background: #161f48;
+        color: #fff;
+
+        border: 1px solid transparent;
+        box-sizing: border-box;
+
+        font-family: "Manrope", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1;
+
+        text-decoration: none;
+        white-space: nowrap;
+        cursor: pointer;
+
+        overflow: hidden;
+
+        transition:
+          background 0.35s ease,
+          color 0.35s ease,
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      /* =================================
+   BUTTON HOVER
+================================= */
+
+      .cpoc-button:hover {
+        background: #f9f9fc;
+        color: #161f48;
+
+        border: 1px solid #161f48;
+
+        transform: translateY(-2px);
+
+        box-shadow: 0 8px 24px rgba(22, 31, 72, 0.25);
+      }
+
+      /* =================================
+   BUTTON TEXT ANIMATION
+================================= */
+
+      .cpoc-button__text {
+        position: relative;
+
+        display: grid;
+        height: 18px;
+
+        overflow: hidden;
+      }
+
+      .cpoc-button__current,
+      .cpoc-button__hover {
+        grid-area: 1 / 1;
+
+        display: block;
+
+        font-family: "Manrope", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 18px;
+
+        white-space: nowrap;
+
+        transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+      }
+
+      .cpoc-button__current {
+        transform: translateY(0);
+      }
+
+      .cpoc-button__hover {
+        transform: translateY(100%);
+      }
+
+      /* Text slides on hover */
+
+      .cpoc-button:hover .cpoc-button__current {
+        transform: translateY(-100%);
+      }
+
+      .cpoc-button:hover .cpoc-button__hover {
+        transform: translateY(0);
+      }
+
+      /* =================================
+   BUTTON ICON
+================================= */
+
+      .cpoc-button__icon {
+        width: 18px;
+        height: 18px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        flex-shrink: 0;
+
+        transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+      }
+
+      .cpoc-button__icon svg {
+        width: 18px;
+        height: 18px;
+
+        display: block;
+        overflow: visible;
+      }
+
+      /* Circle */
+
+      .cpoc-button__circle {
+        fill: #161f48;
+        transition: fill 0.35s ease;
+      }
+
+      /* Arrow */
+
+      .cpoc-button__arrow {
+        fill: none;
+        stroke: #ffffff;
+
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+
+        transition: stroke 0.35s ease;
+      }
+
+      /* Icon rotation on hover */
+
+      .cpoc-button:hover .cpoc-button__icon {
+        transform: rotate(45deg);
+      }
+
+      .cpoc-button:hover .cpoc-button__circle {
+        fill: #161f48;
+      }
+
+      .cpoc-button:hover .cpoc-button__arrow {
+        stroke: #fff;
+      }
+
+      /* =================================
+   ACCESSIBILITY / FOCUS
+================================= */
+
+      .cpoc-button:focus-visible {
+        outline: 2px solid #49609c;
+        outline-offset: 4px;
+      }
+    </style>
+
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;800&amp;display=swap"><style>body,body *{font-family:Cairo,Tahoma,sans-serif!important;letter-spacing:0!important}
+.lxq-card{direction:ltr}.lxq-body,.lxq-man{direction:rtl}.lxq-body{text-align:right}
+input[type=tel],input[type=email]{direction:ltr;text-align:right}
+.hb__btn svg,.cpoc-button__icon svg,.bk-nav svg,.nav__cta svg{transform:scaleX(-1)}</style></head>
+<body>
+     <header class="nav" id="nav">
+      <div class="nav__bar">
+        <div class="nav__top">
+          <a href="./" class="nav__logo">
+            <img class="nav__logo-img" src="../assets/logo/benrahi-souad-logo-white.svg" alt="شعار سعاد بنرحي" loading="lazy">
+            
+          </a>
+
+          <nav class="nav__links" aria-label="التنقل الرئيسي">
+            <a href="./"> الرئيسية </a>
+            <a href="about.html"> من نحن </a>
+
+            <div class="nav__dropdown" id="services">
+              <button type="button" class="nav__services-link" aria-haspopup="true" aria-expanded="false"> خدماتنا <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="nav__menu">
+                <div class="nav__menu-inner">
+                  <a href="droit_de_la_famille.html"> قانون الأسرة </a>
+                  <a href="droit_social.html"> القانون الاجتماعي </a>
+                  <a href="droit_civil.html"> القانون المدني </a>
+                  <a href="Contentieux_administratif.html"> المنازعات الإدارية </a>
+                  <a href="../les_affaires_correctionnelles.html"> القضايا الجنحية </a>
+                  <a href="../droit_commercial.html"> القانون التجاري </a>
+                </div>
+              </div>
+            </div>
+
+            
+            <a href="contact.html"> اتصلوا بنا </a>
+          </nav>
+
+          <div class="nav__actions">
+            <div class="lang" id="lang">
+              <button type="button" class="lang__trigger" aria-expanded="false" aria-controls="langMenu" aria-label="اختيار اللغة">
+                <span class="lang__current"> AR </span>
+                <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </button>
+              <ul class="lang__menu" id="langMenu" hidden="">
+                <li><a href="/Contentieux_administratif.html" lang="fr" hreflang="fr" data-lang="fr">Français</a></li>
+                <li><a href="/en/Contentieux_administratif.html" lang="en" hreflang="en" data-lang="en">English</a></li>
+                <li><a href="/ar/Contentieux_administratif.html" lang="ar" hreflang="ar" data-lang="ar" dir="rtl">العربية</a></li>
+                
+              </ul>
+            </div>
+          
+            <a href="https://wa.me/212648851604" class="nav__cta" target="_blank" rel="noopener noreferrer" aria-label="تواصلوا معنا عبر واتساب"> لنتحدث <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17 17 7M8 7h9v9"></path>
+  </svg>
+</a>
+          
+            <button class="nav__burger" id="burger" aria-label="تبديل القائمة" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="nav__mobile" id="mobileMenu">
+          <a href="/"> الرئيسية </a>
+          <a href="about.html"> من نحن </a>
+          <div class="m-services">
+            <button class="m-services__btn" id="mServicesBtn" aria-expanded="false"> خدماتنا <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div class="m-services__list">
+              <div>
+                <a href="droit_de_la_famille.html"> قانون الأسرة </a>
+                  <a href="droit_social.html"> القانون الاجتماعي </a>
+                  <a href="droit_civil.html"> القانون المدني </a>
+                  <a href="Contentieux_administratif.html"> المنازعات الإدارية </a>
+                  <a href="../les_affaires_correctionnelles.html"> القضايا الجنحية </a>
+                  <a href="../droit_commercial.html"> القانون التجاري </a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html"> اتصلوا بنا </a>
+
+        </div>
+      </div>
+    </header>
+
+  <!-- 1. Hero -->
+  <section class="sf sf-hero" style="background-image: url('assets/image/social_law_bg.png');">
+    <div class="sf-wrap">
+      <div class="sf-hero-text sf-reveal">
+        <p class="sf-crumb"><a href="#"> الرئيسية </a> / <a href="#"> خدماتنا </a> / المنازعات الإدارية </p>
+        <h1> المنازعات الإدارية </h1>
+        <p class="sf-lead"> نقدم لكم المشورة والمساعدة في نزاعاتكم مع الإدارات والهيئات العمومية: الطعن في القرارات الإدارية، والعقود العمومية، والمسؤولية الإدارية، والطعون أمام المحاكم المختصة، في احترام للقانون المغربي. </p>
+        <a class="sf-btn" href="#"> حجز موعد </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. À vos côtés -->
+  <section class="sf sf-about">
+    <div class="sf-wrap sf-columns">
+      <div class="sf-main sf-reveal">
+        <h2> إلى جانبكم <em> في مواجهة قرارات الإدارة. </em></h2>
+        <p> نواكبكم في نزاعاتكم مع إدارات الدولة والجماعات الترابية والمؤسسات العمومية. من تحليل القرار المطعون فيه إلى إعداد الطعن ومتابعة المسطرة، نحرص على الدفاع عن حقوقكم ومصالحكم. ويندرج تدخلنا خصوصاً في إطار القانون رقم 41-90 المحدث للمحاكم الإدارية والقانون رقم 80-03 المحدث لمحاكم الاستئناف الإدارية. </p>
+        <!-- Replace with your photo -->
+        <img class="sf-photo" src="../assets/image/social_law_discuss.png" alt="مواكبة قانونية في المنازعات الإدارية بالمغرب">
+      </div>
+      <aside class="sf-aside sf-reveal">
+        <h2> خدماتنا الأخرى </h2>
+        <a href="droit_de_la_famille.html"> قانون الأسرة </a>
+        <a href="droit_social.html"> القانون الاجتماعي </a>
+        <a href="droit_civil.html"> القانون المدني </a>
+        <a href="../les_affaires_correctionnelles.html"> القضايا الجنحية </a>
+        <a href="../droit_commercial.html"> القانون التجاري </a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 3. Nos interventions -->
+  <section class="sf sf-services">
+    <div class="sf-wrap">
+      <h2 class="sf-reveal"> مجالات <em> تدخلنا </em></h2>
+      <div class="sf-grid">
+      <article class="sf-card sf-reveal">
+        <h3> الطعن في القرارات الإدارية </h3>
+        <p> تحليل القرارات الإدارية الفردية أو التنظيمية التي قد تمس بحقوقكم والطعن فيها، خاصة في حالات عدم الاختصاص أو عيب الشكل أو انعدام التعليل أو خرق القانون. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> منازعات العقود الإدارية </h3>
+        <p> مواكبة في الخلافات المتعلقة بإبرام العقود الإدارية والصفقات العمومية أو تنفيذها أو فسخها، وفق القواعد المطبقة. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> مسؤولية الإدارة </h3>
+        <p> دراسة طلبات التعويض عن الأضرار الناتجة عن أعمال الأشخاص العموميين أو أنشطتهم، والدفاع عن مصالحكم في دعاوى التعويض. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> الوظيفة العمومية ووضعية الموظفين </h3>
+        <p> مساعدة في النزاعات المتعلقة بالوضعية الإدارية للموظفين والأعوان العموميين: المسار المهني، والتعيين، والتأديب، والأجور، والحقوق النظامية. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> المنازعات الضريبية والتحصيل العمومي </h3>
+        <p> مواكبة في المنازعات التي تدخل في الاختصاص الإداري في المجال الضريبي واستخلاص الديون العمومية والمساطر المرتبطة بها. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> المستعجلات والتنفيذ وطرق الطعن </h3>
+        <p> استشارة بشأن المساطر الاستعجالية وطلبات إيقاف التنفيذ عند توفر الشروط القانونية، وكذا الاستئنافات والنقض والإجراءات المتعلقة بتنفيذ الأحكام. </p>
+      </article>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- process section -->
+
+    <section class="process" id="deroulement">
+      <div class="process__inner">
+        <p class="process__eyebrow"> مراحل العمل </p>
+        <h2 class="process__title"> أربع مراحل بكل شفافية </h2>
+
+        <ol class="process__steps">
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">‪1‬</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> اتصل بنا </h3>
+            <p class="step__text"> لقاء أولي لعرض النزاع وتحديد الإدارة المعنية ورصد آجال الطعن المحتملة. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">‪2‬</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> الاستشارة </h3>
+            <p class="step__text"> دراسة القرار الإداري والمراسلات مع الإدارة والعقود والوثائق المفيدة، ثم عرض الخيارات القانونية والأتعاب. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">‪3‬</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> المسطرة </h3>
+            <p class="step__text"> تحديد الاستراتيجية القضائية أو الودية، وإعداد الطعون والمذكرات، والمؤازرة أمام المحاكم الإدارية المختصة. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">‪4‬</span>
+            </div>
+            <h3 class="step__title"> التتبع </h3>
+            <p class="step__text"> نطلعكم على تطورات الملف وتبادل المذكرات والجلسات والأحكام الصادرة والخطوات المقبلة. </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- faq -->
+
+    <section class="lw-faq" id="faq" aria-labelledby="lw-faq-title">
+  <div class="lw-faq__inner">
+    <div class="lw-faq__left">
+      <span class="lw-faq__label"> الأسئلة الشائعة </span>
+      <h2 class="lw-faq__title" id="lw-faq-title"> الأسئلة الشائعة </h2>
+      <p class="lw-faq__sub"> لديكم سؤال آخر؟ يرجى التواصل مع فريقنا. </p>
+      <a class="lw-faq__cta" href="#contact"> تواصلوا مع فريقنا </a>
+    </div>
+
+    <ul class="lw-faq__list">
+      <li class="lw-faq__item is-open">
+        <button class="lw-faq__q" type="button" aria-expanded="true" aria-controls="lw-faq-a1" id="lw-faq-q1">
+          <span> ما هي أوقات عمل المكتب؟ </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a1" role="region" aria-labelledby="lw-faq-q1">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> يستقبل المكتب من الاثنين إلى الجمعة، من 9:00 إلى 16:30. يُستحسن الاتصال بالرقم 06 48 85 16 04 أو المراسلة عبر واتساب لتحديد موعد. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a2" id="lw-faq-q2">
+          <span> أين يوجد المكتب؟ </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a2" role="region" aria-labelledby="lw-faq-q2">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> إقامة ياسمين، العمارة A، الطابق الأرضي، رقم 6، عند ملتقى شارع المقاومة وشارع القاضي عياض، بأكادير. توجد الخريطة أسفل هذه الصفحة. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a3" id="lw-faq-q3">
+          <span> ما أنواع الملفات التي تتولونها؟ </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a3" role="region" aria-labelledby="lw-faq-q3">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> يتدخل المكتب خصوصاً في قانون الأسرة وقانون الشغل والقانون العقاري وقانون الأعمال والقانون الجنائي. تواصلوا معنا لعرض وضعيتكم وسنخبركم بإمكانية مواكبتكم. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a4" id="lw-faq-q4">
+          <span> كم تستغرق مسطرة الطلاق؟ </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a4" role="region" aria-labelledby="lw-faq-q4">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> يتوقف ذلك على نوع الطلاق ووجود أبناء ومحاولات الصلح التي تفرضها المحكمة. خلال الاستشارة نشرح لكم المسطرة الملائمة لوضعيتكم والآجال المتوقعة. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a5" id="lw-faq-q5">
+          <span> تعرضت للفصل عن العمل: ماذا أفعل؟ </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a5" role="region" aria-labelledby="lw-faq-q5">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> احتفظوا بجميع وثائقكم (عقد الشغل وشهادات الأجر وشهادة العمل والمراسلات) وتواصلوا مع المكتب بسرعة، لأن بعض الآجال قصيرة. سندرس الطابع التعسفي للفصل والتعويضات المستحقة. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a6" id="lw-faq-q6">
+          <span> ماذا أحضر في الموعد الأول؟ </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a6" role="region" aria-labelledby="lw-faq-q6">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> بطاقتكم الوطنية وكل الوثائق المتعلقة بالقضية: العقود والأحكام السابقة والعقود الرسمية والمراسلات أو الشهادات. وسنرى معاً ما ينقص. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a7" id="lw-faq-q7">
+          <span> كيف تحدد الأتعاب؟ </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a7" role="region" aria-labelledby="lw-faq-q7">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> حسب طبيعة الملف ومدى تعقيده. يتم الاتفاق عليها بوضوح قبل أي إجراء، طبقاً لقواعد مهنة المحاماة. </p>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+    </section>
+
+    <!-- cta -->
+    <footer class="lw-foot" id="footer">
+      <div class="lw-foot__inner">
+        <div class="lw-foot__top">
+          <div class="lw-foot__brand-col">
+            <div class="lw-foot__brand">
+              <img src="../assets/logo/Souadbenrahi_vertical.svg" alt="">
+            </div>
+            <!-- <p class="lw-foot__about">
+              A law firm dedicated to providing exceptional legal services
+              across a wide range of practice areas.
+            </p> -->
+          </div>
+
+          <nav aria-label="روابط سريعة">
+            <h3 class="lw-foot__heading"> روابط سريعة </h3>
+            <ul class="lw-foot__list">
+              <li><a href="./"> الرئيسية </a></li>
+              <li><a href="about.html"> من نحن </a></li>
+              <li><a href="contact.html"> اتصلوا بنا </a></li>
+              <!-- <li><a href="#case-studies">Case Studies</a></li>
+              <li><a href="#attorneys">Our Attorneys</a></li> -->
+              <li><a href="#faq"> الأسئلة الشائعة </a></li>
+            </ul>
+          </nav>
+
+          <nav aria-label="خدماتنا">
+            <h3 class="lw-foot__heading"> خدماتنا </h3>
+            <ul class="lw-foot__list">
+              <li><a href="droit_de_la_famille.html"> قانون الأسرة </a></li>
+              <li><a href="droit_social.html"> القانون الاجتماعي </a></li>
+              <li><a href="droit_civil.html"> القانون المدني </a></li>
+              <li><a href="Contentieux_administratif.html"> المنازعات الإدارية </a></li>
+              <li><a href="../les_affaires_correctionnelles.html"> القضايا الجنحية </a></li>
+              <li><a href="../droit_commercial.html"> القانون التجاري </a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <h3 class="lw-foot__heading"> اتصل بنا </h3>
+            <ul class="lw-foot__list">
+              <li> زاوية شارع المقاومة وشارع القاضي عياض، إقامة ياسمين، العمارة A، الطابق الأرضي، رقم 6، أكادير </li>
+              <li><a href="tel:+000000000000">‪+212 6 48 85 16 04‬</a></li>
+              <li>
+                <a href="mailto:hello@yourfirm.com">hello@yourfirm.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lw-foot__bottom">
+          <p class="lw-foot__copy"> © 2026 الأستاذة سعاد بنرحي. جميع الحقوق محفوظة. </p>
+          <ul class="lw-foot__social">
+            <li>
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5c0-1.5 1-2.5 2.5-2.5S17 11 17 12.5V16"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 4l16 16M20 4 4 20"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <!-- footer -->
+    <footer class="lw-foot" id="footer">
+      <div class="lw-foot__inner">
+        <div class="lw-foot__top">
+          <div class="lw-foot__brand-col">
+            <div class="lw-foot__brand">
+              <img src="../assets/logo/logo_francais_horizontal.svg" alt="">
+            </div>
+            <!-- <p class="lw-foot__about">
+              A law firm dedicated to providing exceptional legal services
+              across a wide range of practice areas.
+            </p> -->
+          </div>
+
+          <nav aria-label="روابط سريعة">
+            <h3 class="lw-foot__heading"> التنقل </h3>
+            <ul class="lw-foot__list">
+              <li><a href="#"> من نحن </a></li>
+              <li><a href="#services"> خدماتنا </a></li>
+              <li><a href="#advantage"> مزايانا </a></li>
+              <li><a href="#case-studies"> ملفاتنا </a></li>
+              <li><a href="#attorneys"> محامونا </a></li>
+              <li><a href="#faq"> الأسئلة الشائعة </a></li>
+            </ul>
+          </nav>
+
+          <nav aria-label="خدماتنا">
+            <h3 class="lw-foot__heading"> المنازعات الإدارية </h3>
+            <ul class="lw-foot__list">
+              <li><a href="#services"> الطعن في القرارات الإدارية </a></li>
+              <li><a href="#services"> منازعات العقود الإدارية </a></li>
+              <li><a href="#services"> مسؤولية الإدارة </a></li>
+              <li><a href="#services"> الوظيفة العمومية ووضعية الموظفين </a></li>
+              <li><a href="#case-studies"> المنازعات الضريبية والتحصيل العمومي </a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <h3 class="lw-foot__heading"> اتصل بنا </h3>
+            <ul class="lw-foot__list">
+              <li> عنوانكم، أكادير، المغرب </li>
+              <li><a href="tel:+000000000000">‪+000 000 000 000‬</a></li>
+              <li>
+                <a href="mailto:hello@yourfirm.com">hello@yourfirm.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lw-foot__bottom">
+          <p class="lw-foot__copy"> © 2026 مكتب سعاد بنرحي. جميع الحقوق محفوظة. </p>
+          <ul class="lw-foot__social">
+            <li>
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5c0-1.5 1-2.5 2.5-2.5S17 11 17 12.5V16"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 4l16 16M20 4 4 20"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../scripts/navbar.js"></script>
+    <script src="../scripts/index.js"></script>
+    <script src="../scripts/faq.js"></script>
+    <script src="../scripts/steps.js"></script>
+    <script src="../scripts/metrics.js"></script>
+
+    <script>
+        // Fade sections and cards in as they scroll into view
+const items = document.querySelectorAll('.sf-reveal');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.remove('is-hidden');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.15 });
+
+  items.forEach((item) => {
+    item.classList.add('is-hidden');
+    observer.observe(item);
+  });
+}
+
+    </script>
+  
+
+</body></html>

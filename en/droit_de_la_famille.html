@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Family law </title>
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/language-switcher.css">
+    <link rel="stylesheet" href="../css/faq.css">
+    <link rel="stylesheet" href="../css/cta.css">
+    <link rel="stylesheet" href="../css/steps.css">
+    <link rel="stylesheet" href="../css/services.css">
+    
+
+    <!-- ===== FAQ SECTION — paste into a WordPress "Custom HTML" widget ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+     
+
+    <!-- KEEP YOUR EXISTING <section class="lw-faq" id="faq"> ... </section> AND <script> HERE, UNCHANGED -->
+    <!-- button -->
+
+    <style>
+      /* =================================
+   REUSABLE BUTTON
+================================= */
+
+      .cpoc-button {
+        width: max-content;
+        min-width: 0;
+        height: 48px;
+        padding: 12px 22px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        background: #161f48;
+        color: #fff;
+
+        border: 1px solid transparent;
+        box-sizing: border-box;
+
+        font-family: "Manrope", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1;
+
+        text-decoration: none;
+        white-space: nowrap;
+        cursor: pointer;
+
+        overflow: hidden;
+
+        transition:
+          background 0.35s ease,
+          color 0.35s ease,
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      /* =================================
+   BUTTON HOVER
+================================= */
+
+      .cpoc-button:hover {
+        background: #f9f9fc;
+        color: #161f48;
+
+        border: 1px solid #161f48;
+
+        transform: translateY(-2px);
+
+        box-shadow: 0 8px 24px rgba(22, 31, 72, 0.25);
+      }
+
+      /* =================================
+   BUTTON TEXT ANIMATION
+================================= */
+
+      .cpoc-button__text {
+        position: relative;
+
+        display: grid;
+        height: 18px;
+
+        overflow: hidden;
+      }
+
+      .cpoc-button__current,
+      .cpoc-button__hover {
+        grid-area: 1 / 1;
+
+        display: block;
+
+        font-family: "Manrope", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 18px;
+
+        white-space: nowrap;
+
+        transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+      }
+
+      .cpoc-button__current {
+        transform: translateY(0);
+      }
+
+      .cpoc-button__hover {
+        transform: translateY(100%);
+      }
+
+      /* Text slides on hover */
+
+      .cpoc-button:hover .cpoc-button__current {
+        transform: translateY(-100%);
+      }
+
+      .cpoc-button:hover .cpoc-button__hover {
+        transform: translateY(0);
+      }
+
+      /* =================================
+   BUTTON ICON
+================================= */
+
+      .cpoc-button__icon {
+        width: 18px;
+        height: 18px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        flex-shrink: 0;
+
+        transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+      }
+
+      .cpoc-button__icon svg {
+        width: 18px;
+        height: 18px;
+
+        display: block;
+        overflow: visible;
+      }
+
+      /* Circle */
+
+      .cpoc-button__circle {
+        fill: #161f48;
+        transition: fill 0.35s ease;
+      }
+
+      /* Arrow */
+
+      .cpoc-button__arrow {
+        fill: none;
+        stroke: #ffffff;
+
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+
+        transition: stroke 0.35s ease;
+      }
+
+      /* Icon rotation on hover */
+
+      .cpoc-button:hover .cpoc-button__icon {
+        transform: rotate(45deg);
+      }
+
+      .cpoc-button:hover .cpoc-button__circle {
+        fill: #161f48;
+      }
+
+      .cpoc-button:hover .cpoc-button__arrow {
+        stroke: #fff;
+      }
+
+      /* =================================
+   ACCESSIBILITY / FOCUS
+================================= */
+
+      .cpoc-button:focus-visible {
+        outline: 2px solid #49609c;
+        outline-offset: 4px;
+      }
+    </style>
+
+
+
+
+  </head>
+  <body>
+     <header class="nav" id="nav">
+      <div class="nav__bar">
+        <div class="nav__top">
+          <a href="./" class="nav__logo">
+            <img class="nav__logo-img" src="../assets/logo/benrahi-souad-logo-white.svg" alt="Souad Benrahi logo" loading="lazy">
+            
+          </a>
+
+          <nav class="nav__links" aria-label="Main">
+            <a href="./"> Home </a>
+            <a href="about.html"> About </a>
+
+            <div class="nav__dropdown" id="services">
+              <button type="button" class="nav__services-link" aria-haspopup="true" aria-expanded="false"> Services <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="nav__menu">
+                <div class="nav__menu-inner">
+                  <a href="droit_de_la_famille.html"> Family law </a>
+                  <a href="../droit_social.html"> Social law </a>
+                  <a href="../droit_civil.html"> Civil law </a>
+                  <a href="../Contentieux_administratif.html"> Administrative litigation </a>
+                  <a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a>
+                  <a href="../droit_commercial.html"> Commercial law </a>
+                </div>
+              </div>
+            </div>
+
+            
+            <a href="contact.html"> Contact us </a>
+          </nav>
+
+          <div class="nav__actions">
+            <div class="lang" id="lang">
+              <button type="button" class="lang__trigger" aria-expanded="false" aria-controls="langMenu" aria-label="Choose language">
+                <span class="lang__current"> EN </span>
+                <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </button>
+              <ul class="lang__menu" id="langMenu" hidden="">
+                <li><a href="/droit_de_la_famille.html" lang="fr" hreflang="fr" data-lang="fr">Français</a></li>
+                <li><a href="/en/droit_de_la_famille.html" lang="en" hreflang="en" data-lang="en">English</a></li>
+                <li><a href="/ar/droit_de_la_famille.html" lang="ar" hreflang="ar" data-lang="ar" dir="rtl">العربية</a></li>
+                
+              </ul>
+            </div>
+          
+            <a href="https://wa.me/212648851604" class="nav__cta" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp"> Let's talk <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17 17 7M8 7h9v9"></path>
+  </svg>
+</a>
+          
+            <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="nav__mobile" id="mobileMenu">
+          <a href="/"> Home </a>
+          <a href="about.html"> About </a>
+          <div class="m-services">
+            <button class="m-services__btn" id="mServicesBtn" aria-expanded="false"> Services <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div class="m-services__list">
+              <div>
+                <a href="droit_de_la_famille.html"> Family law </a>
+                  <a href="../droit_social.html"> Social law </a>
+                  <a href="../droit_civil.html"> Civil law </a>
+                  <a href="../Contentieux_administratif.html"> Administrative litigation </a>
+                  <a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a>
+                  <a href="../droit_commercial.html"> Commercial law </a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html"> Contact us </a>
+
+        </div>
+      </div>
+    </header>
+
+  <!-- 1. Hero -->
+  <section class="sf sf-hero">
+    <div class="sf-wrap">
+      <div class="sf-hero-text sf-reveal">
+        <p class="sf-crumb"><a href="#"> Home </a> / <a href="#"> Services </a> / Family law </p>
+        <h1> Family law </h1>
+        <p class="sf-lead"> Attentive, confidential support to protect your rights and those of your children. </p>
+        <a class="sf-btn" href="#"> Book an appointment </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. À vos côtés -->
+  <section class="sf sf-about">
+    <div class="sf-wrap sf-columns">
+      <div class="sf-main sf-reveal">
+        <h2> By your side during <em> sensitive moments. </em></h2>
+        <p> We advise and assist you in your family matters, at every stage of the procedure, favouring an amicable solution whenever possible. </p>
+        <!-- Replace with your photo -->
+        <img class="sf-photo" src="../assets/image/lawyer_discussion.png" alt="Support in family law">
+      </div>
+      <aside class="sf-aside sf-reveal">
+        <h2> Our other services </h2>
+        <a href="../droit_social.html"> Social law </a>
+        <a href="../droit_civil.html"> Civil law </a>
+        <a href="../contentieux_administratif.html"> Administrative litigation </a>
+        <a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a>
+        <a href="../droit_commercial.html"> Commercial law </a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 3. Nos interventions -->
+  <section class="sf sf-services">
+    <div class="sf-wrap">
+      <h2 class="sf-reveal"> Our areas of <em> intervention </em></h2>
+      <div class="sf-grid">
+      <article class="sf-card sf-reveal">
+        <h3> Divorce </h3>
+        <p> Advice and representation, whether the separation is amicable or contested. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Child custody </h3>
+        <p> Custody, visitation rights and decisions made in the best interests of the child. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Maintenance payments </h3>
+        <p> Applications for maintenance, and its review and enforcement. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Marriage </h3>
+        <p> Formalities, deeds and recognition of marriage. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Parentage </h3>
+        <p> Establishing and contesting parentage. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Inheritance </h3>
+        <p> Division of assets and heirs' rights. </p>
+      </article>
+      </div>
+    </div>
+  </section>
+
+    <!-- process section -->
+
+    <section class="process" id="deroulement">
+      <div class="process__inner">
+        <p class="process__eyebrow"> How it works </p>
+        <h2 class="process__title"> Four steps, fully transparent </h2>
+
+        <ol class="process__steps">
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">1</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> Contact </h3>
+            <p class="step__text"> A call or WhatsApp message to briefly explain your matter and arrange an appointment. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">2</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> Consultation </h3>
+            <p class="step__text"> At the office: review of documents, possible solutions and a clear explanation of fees. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">3</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> Proceedings </h3>
+            <p class="step__text"> Drafting of petitions and submissions, oral argument and representation in court. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">4</span>
+            </div>
+            <h3 class="step__title"> Follow-up </h3>
+            <p class="step__text"> We keep you informed of your case through to judgment and its enforcement. </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+
+    <!-- faq -->
+
+    <section class="lw-faq" id="faq" aria-labelledby="lw-faq-title">
+  <div class="lw-faq__inner">
+    <div class="lw-faq__left">
+      <span class="lw-faq__label"> FAQ. </span>
+      <h2 class="lw-faq__title" id="lw-faq-title"> Frequently asked questions </h2>
+      <p class="lw-faq__sub"> Have another question? Please contact our team. </p>
+      <a class="lw-faq__cta" href="#contact"> Contact our team </a>
+    </div>
+
+    <ul class="lw-faq__list">
+      <li class="lw-faq__item is-open">
+        <button class="lw-faq__q" type="button" aria-expanded="true" aria-controls="lw-faq-a1" id="lw-faq-q1">
+          <span> What are the firm's opening hours? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a1" role="region" aria-labelledby="lw-faq-q1">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> The firm receives clients Monday to Friday, from 9:00 to 16:30. We recommend calling 06 48 85 16 04 or writing on WhatsApp to arrange an appointment. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a2" id="lw-faq-q2">
+          <span> Where is the firm located? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a2" role="region" aria-labelledby="lw-faq-q2">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> Résidence Yasmine, Block A, ground floor, No. 6, at the corner of Boulevard Al Moukaouama and Boulevard Al Qadi Ayad, in Agadir. The map is at the bottom of this page. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a3" id="lw-faq-q3">
+          <span> What types of cases do you handle? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a3" role="region" aria-labelledby="lw-faq-q3">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> The firm mainly handles family law, employment law, real estate law, business law and criminal law. Contact us to describe your situation and we will tell you whether we can assist you. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a4" id="lw-faq-q4">
+          <span> How long does a divorce procedure take? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a4" role="region" aria-labelledby="lw-faq-q4">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> It depends on the type of divorce, whether children are involved and the reconciliation attempts required by the court. During the consultation, we explain the procedure that applies to your situation and the expected timeframes. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a5" id="lw-faq-q5">
+          <span> I have been dismissed: what should I do? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a5" role="region" aria-labelledby="lw-faq-q5">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> Keep all your documents (contract, payslips, employment certificate, letters) and contact the firm quickly, as some deadlines are short. We will examine whether the dismissal was abusive and what compensation is due. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a6" id="lw-faq-q6">
+          <span> What should I bring to the first appointment? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a6" role="region" aria-labelledby="lw-faq-q6">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> Your national ID card and all documents related to the case: contracts, previous judgments, deeds, letters or certificates. We will review together what is missing. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a7" id="lw-faq-q7">
+          <span> How are fees determined? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a7" role="region" aria-labelledby="lw-faq-q7">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> According to the nature and complexity of the case. They are agreed clearly before any step is taken, in accordance with the rules of the legal profession. </p>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+    <!-- cta -->
+    <section class="lw-cta" id="cta" aria-labelledby="lw-cta-title">
+  <div class="lw-cta__box">
+    <h2 class="lw-cta__title" id="lw-cta-title"> Facing legal difficulties? We are here to help </h2>
+    <p class="lw-cta__text"> From complex disputes to everyday legal matters, trust us to support you. </p>
+    <a class="lw-cta__btn" href="#contact"> Get started </a>
+  </div>
+</section>
+
+    <!-- footer -->
+    <footer class="lw-foot" id="footer">
+      <div class="lw-foot__inner">
+        <div class="lw-foot__top">
+          <div class="lw-foot__brand-col">
+            <div class="lw-foot__brand">
+              <img src="../assets/logo/Souadbenrahi_vertical.svg" alt="">
+            </div>
+            <!-- <p class="lw-foot__about">
+              A law firm dedicated to providing exceptional legal services
+              across a wide range of practice areas.
+            </p> -->
+          </div>
+
+          <nav aria-label="Explore">
+            <h3 class="lw-foot__heading"> Explore </h3>
+            <ul class="lw-foot__list">
+              <li><a href="./"> Home </a></li>
+              <li><a href="about.html"> About </a></li>
+              <li><a href="contact.html"> Contact us </a></li>
+              <!-- <li><a href="#case-studies">Case Studies</a></li>
+              <li><a href="#attorneys">Our Attorneys</a></li> -->
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+
+          <nav aria-label="Services">
+            <h3 class="lw-foot__heading"> Services </h3>
+            <ul class="lw-foot__list">
+              <li><a href="droit_de_la_famille.html"> Family law </a></li>
+              <li><a href="../droit_social.html"> Social law </a></li>
+              <li><a href="../droit_civil.html"> Civil law </a></li>
+              <li><a href="../Contentieux_administratif.html"> Administrative litigation </a></li>
+              <li><a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a></li>
+              <li><a href="../droit_commercial.html"> Commercial law </a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <h3 class="lw-foot__heading"> Contact </h3>
+            <ul class="lw-foot__list">
+              <li> Corner of Al Moukaouama and Al Qadi Ayad boulevards, Résidence Yasmine, Block A, ground floor, No. 6, Agadir </li>
+              <li><a href="tel:+000000000000">+212 6 48 85 16 04</a></li>
+              <li>
+                <a href="mailto:hello@yourfirm.com">hello@yourfirm.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lw-foot__bottom">
+          <p class="lw-foot__copy"> © 2026 Souad Benrahi. All rights reserved. </p>
+          <ul class="lw-foot__social">
+            <li>
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5c0-1.5 1-2.5 2.5-2.5S17 11 17 12.5V16"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 4l16 16M20 4 4 20"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../scripts/navbar.js"></script>
+    <script src="../scripts/language-switcher.js"></script>
+    <script src="../scripts/index.js"></script>
+    <script src="../scripts/faq.js"></script>
+    <script src="../scripts/steps.js"></script>
+    <script src="../scripts/metrics.js"></script>
+
+    <script>
+        // Fade sections and cards in as they scroll into view
+const items = document.querySelectorAll('.sf-reveal');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.remove('is-hidden');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.15 });
+
+  items.forEach((item) => {
+    item.classList.add('is-hidden');
+    observer.observe(item);
+  });
+}
+
+    </script>
+  
+
+</body></html>

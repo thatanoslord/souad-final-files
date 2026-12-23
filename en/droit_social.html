@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> Social law </title>
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/footer.css">
+    <link rel="stylesheet" href="../css/faq.css">
+    <link rel="stylesheet" href="../css/cta.css">
+    <link rel="stylesheet" href="../css/steps.css">
+    <link rel="stylesheet" href="../css/services.css">
+    <link rel="stylesheet" href="../css/language-switcher.css">
+
+    
+    <!-- ===== FAQ SECTION — paste into a WordPress "Custom HTML" widget ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+    <!-- KEEP YOUR EXISTING <section class="lw-faq" id="faq"> ... </section> AND <script> HERE, UNCHANGED -->
+    <!-- button -->
+
+    <style>
+      /* =================================
+   REUSABLE BUTTON
+================================= */
+
+      .cpoc-button {
+        width: max-content;
+        min-width: 0;
+        height: 48px;
+        padding: 12px 22px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+
+        background: #161f48;
+        color: #fff;
+
+        border: 1px solid transparent;
+        box-sizing: border-box;
+
+        font-family: "Manrope", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 1;
+
+        text-decoration: none;
+        white-space: nowrap;
+        cursor: pointer;
+
+        overflow: hidden;
+
+        transition:
+          background 0.35s ease,
+          color 0.35s ease,
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+      }
+
+      /* =================================
+   BUTTON HOVER
+================================= */
+
+      .cpoc-button:hover {
+        background: #f9f9fc;
+        color: #161f48;
+
+        border: 1px solid #161f48;
+
+        transform: translateY(-2px);
+
+        box-shadow: 0 8px 24px rgba(22, 31, 72, 0.25);
+      }
+
+      /* =================================
+   BUTTON TEXT ANIMATION
+================================= */
+
+      .cpoc-button__text {
+        position: relative;
+
+        display: grid;
+        height: 18px;
+
+        overflow: hidden;
+      }
+
+      .cpoc-button__current,
+      .cpoc-button__hover {
+        grid-area: 1 / 1;
+
+        display: block;
+
+        font-family: "Manrope", sans-serif;
+        font-size: 16px;
+        font-weight: 700;
+        line-height: 18px;
+
+        white-space: nowrap;
+
+        transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+      }
+
+      .cpoc-button__current {
+        transform: translateY(0);
+      }
+
+      .cpoc-button__hover {
+        transform: translateY(100%);
+      }
+
+      /* Text slides on hover */
+
+      .cpoc-button:hover .cpoc-button__current {
+        transform: translateY(-100%);
+      }
+
+      .cpoc-button:hover .cpoc-button__hover {
+        transform: translateY(0);
+      }
+
+      /* =================================
+   BUTTON ICON
+================================= */
+
+      .cpoc-button__icon {
+        width: 18px;
+        height: 18px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        flex-shrink: 0;
+
+        transition: transform 0.4s cubic-bezier(0.76, 0, 0.24, 1);
+      }
+
+      .cpoc-button__icon svg {
+        width: 18px;
+        height: 18px;
+
+        display: block;
+        overflow: visible;
+      }
+
+      /* Circle */
+
+      .cpoc-button__circle {
+        fill: #161f48;
+        transition: fill 0.35s ease;
+      }
+
+      /* Arrow */
+
+      .cpoc-button__arrow {
+        fill: none;
+        stroke: #ffffff;
+
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+
+        transition: stroke 0.35s ease;
+      }
+
+      /* Icon rotation on hover */
+
+      .cpoc-button:hover .cpoc-button__icon {
+        transform: rotate(45deg);
+      }
+
+      .cpoc-button:hover .cpoc-button__circle {
+        fill: #161f48;
+      }
+
+      .cpoc-button:hover .cpoc-button__arrow {
+        stroke: #fff;
+      }
+
+      /* =================================
+   ACCESSIBILITY / FOCUS
+================================= */
+
+      .cpoc-button:focus-visible {
+        outline: 2px solid #49609c;
+        outline-offset: 4px;
+      }
+    </style>
+
+    <!-- attorneys -->
+
+    <style>
+      .lxt {
+        container-type: inline-size;
+        width: 100%;
+        margin: 0 auto;
+        background: #f6f3ef;
+        color: #152837;
+        font-family: "DM Sans", sans-serif;
+        text-align: center;
+      }
+      .lxt *,
+      .lxt *::before,
+      .lxt *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      /* --u is 1px at 1400px wide and shrinks with the section */
+      .lxt-wrap {
+        --u: min(1px, 100cqw / 1400);
+        padding: calc(117 * var(--u)) 0 calc(110 * var(--u));
+      }
+      .lxt-kicker {
+        color: #bf9456;
+        font-size: calc(21.6 * var(--u));
+        line-height: calc(30 * var(--u));
+      }
+      .lxt h2 {
+        color: inherit;
+        font:
+          500 calc(46.3 * var(--u)) / calc(60 * var(--u)) "Playfair Display",
+          serif;
+        margin-top: calc(4 * var(--u));
+      }
+      .lxt h2 em {
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-thickness: max(1px, calc(2 * var(--u)));
+        text-underline-offset: calc(10 * var(--u));
+        text-decoration-skip-ink: none;
+      }
+      .lxt-grid {
+        display: grid;
+        grid-template-columns: repeat(4, calc(297 * var(--u)));
+        gap: calc(32 * var(--u));
+        justify-content: center;
+        margin-top: calc(66 * var(--u)) !important;
+      }
+      .lxt-card {
+        background: #fff;
+        height: calc(432 * var(--u));
+        padding: calc(42 * var(--u)) calc(42 * var(--u)) 0 !important;
+        border-radius: calc(6 * var(--u));
+        box-shadow: 0 calc(14 * var(--u)) calc(45 * var(--u))
+          rgba(60, 45, 25, 0.08);
+        transition: transform 0.25s;
+      }
+      .lxt-card:hover {
+        transform: translateY(-6px);
+      }
+      .lxt-card img {
+        display: block;
+        margin: 0 auto !important;
+        width: calc(162 * var(--u));
+        height: calc(162 * var(--u));
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .lxt-card h3 {
+        color: inherit;
+        margin-top: calc(20 * var(--u));
+        font:
+          700 calc(19.8 * var(--u)) / calc(30 * var(--u)) "Playfair Display",
+          serif;
+      }
+      .lxt-card p {
+        margin-top: calc(7 * var(--u));
+        color: #8b9298;
+        font-size: calc(18.4 * var(--u));
+        line-height: calc(30 * var(--u));
+      }
+      .lxt-card p a {
+        color: #152837;
+        font-weight: 700;
+        text-decoration: underline;
+        text-underline-offset: calc(5 * var(--u));
+      }
+      .lxt-social {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        gap: calc(26 * var(--u));
+        border-top: 1px solid #ebe9e6;
+        margin-top: calc(27 * var(--u)) !important;
+        padding-top: calc(28 * var(--u)) !important;
+      }
+      .lxt-social a {
+        display: grid;
+        place-items: center;
+        width: calc(21 * var(--u));
+        height: calc(21 * var(--u));
+        color: #152837;
+      }
+      .lxt-social svg {
+        width: calc(19 * var(--u));
+        height: calc(19 * var(--u));
+      }
+      .lxt a:hover {
+        color: #b98d3e;
+      }
+      .lxt a:focus-visible {
+        outline: 2px solid #b98d3e;
+        outline-offset: 3px;
+      }
+
+      @container (max-width: 1000px) {
+        .lxt-wrap {
+          --u: 1px;
+          padding: 64px 20px;
+        }
+        .lxt h2 {
+          font-size: clamp(32px, 7cqw, 48px);
+          line-height: 1.25;
+        }
+        .lxt-grid {
+          grid-template-columns: repeat(2, minmax(0, 297px));
+          gap: 24px;
+          margin-top: 44px !important;
+        }
+        .lxt-card {
+          height: auto;
+          padding: 36px 20px 30px !important;
+        }
+      }
+      @container (max-width: 560px) {
+        .lxt-grid {
+          grid-template-columns: minmax(0, 320px);
+        }
+      }
+    </style>
+
+    <!-- quote -->
+    <style>
+      .lxq {
+        container-type: inline-size;
+        width: 100%;
+        margin: 0 auto;
+        background: linear-gradient(to bottom, #f6f3ef 50%, #fff 50%);
+      }
+      .lxq *,
+      .lxq *::before,
+      .lxq *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      /* --u is 1px at 1400px wide and shrinks with the section */
+      .lxq-wrap {
+        --u: min(1px, 100cqw / 1400);
+        padding: calc(87 * var(--u)) 0;
+      }
+      .lxq-card {
+        position: relative;
+        overflow: hidden;
+        isolation: isolate;
+        margin: 0 auto;
+        width: calc(1284 * var(--u));
+        height: calc(528 * var(--u));
+        border-radius: calc(6 * var(--u));
+        background: #161f48;
+        color: #fff;
+      }
+      .lxq-ring {
+        position: absolute;
+        z-index: 0;
+        border-radius: 50%;
+        left: calc(681 * var(--u));
+        top: calc(-130 * var(--u));
+        width: calc(536 * var(--u));
+        height: calc(536 * var(--u));
+        border: calc(75 * var(--u)) solid rgba(255, 255, 255, 0.028);
+      }
+      .lxq-man {
+        position: absolute;
+        z-index: 1;
+        display: block;
+        left: calc(625 * var(--u));
+        bottom: 0;
+        width: calc(620 * var(--u));
+        height: auto;
+      }
+      .lxq-word {
+        position: absolute;
+        z-index: 2;
+        pointer-events: none;
+        user-select: none;
+        white-space: nowrap;
+        left: calc(108 * var(--u));
+        top: calc(378 * var(--u));
+        font:
+          italic 700 calc(195 * var(--u)) / calc(200 * var(--u))
+            "Playfair Display",
+          serif;
+        color: rgba(255, 255, 255, 0.09);
+      }
+      .lxq-body {
+        position: absolute;
+        z-index: 3;
+        left: calc(128 * var(--u));
+        top: calc(101 * var(--u));
+      }
+      .lxq-mark {
+        display: block;
+        width: calc(49 * var(--u));
+        height: calc(38 * var(--u));
+        margin-left: calc(7 * var(--u)) !important;
+        fill: #b98d3e;
+      }
+      .lxq-body blockquote {
+        margin-top: calc(26 * var(--u)) !important;
+        border: 0;
+        font:
+          normal 500 calc(29 * var(--u)) / calc(43.3 * var(--u))
+            "Playfair Display",
+          serif;
+        white-space: nowrap;
+        color: #fff;
+      }
+      .lxq-body em {
+        font-weight: 700;
+        text-decoration: underline;
+        text-decoration-thickness: max(1px, calc(2 * var(--u)));
+        text-underline-offset: calc(6 * var(--u));
+        text-decoration-skip-ink: none;
+      }
+      .lxq-author {
+        margin-top: calc(34 * var(--u)) !important;
+        font:
+          700 calc(16 * var(--u)) / calc(22 * var(--u)) "DM Sans",
+          sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #b98d3e;
+      }
+
+      @container (max-width: 800px) {
+        .lxq-wrap {
+          --u: 1px;
+          padding: 40px 16px;
+        }
+        .lxq-card {
+          width: 100%;
+          max-width: 520px;
+          height: auto;
+          display: flex;
+          flex-direction: column;
+        }
+        .lxq-body {
+          position: relative;
+          left: auto;
+          top: auto;
+          padding: 28px 28px 96px !important;
+        }
+        .lxq-body blockquote {
+          white-space: normal;
+          font-size: clamp(22px, 6.6cqw, 29px);
+          line-height: 1.45;
+        }
+        .lxq-body blockquote br {
+          display: none;
+        }
+        .lxq-man {
+          position: relative;
+          left: auto;
+          bottom: auto;
+          width: 100%;
+          -webkit-mask-image: linear-gradient(#000 82%, transparent);
+          mask-image: linear-gradient(#000 82%, transparent);
+        }
+        .lxq-ring {
+          left: 50%;
+          top: auto;
+          bottom: -40px;
+          transform: translateX(-50%);
+        }
+        .lxq-word {
+          left: 50%;
+          top: auto;
+          bottom: -30px;
+          transform: translateX(-50%);
+          font-size: 30cqw;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="nav" id="nav">
+      <div class="nav__bar">
+        <div class="nav__top">
+          <a href="./" class="nav__logo">
+            <img class="nav__logo-img" src="../assets/logo/benrahi-souad-logo-white.svg" alt="Souad Benrahi logo" loading="lazy">
+            
+          </a>
+
+          <nav class="nav__links" aria-label="Main">
+            <a href="./"> Home </a>
+            <a href="about.html"> About </a>
+
+            <div class="nav__dropdown" id="services">
+              <button type="button" class="nav__services-link" aria-haspopup="true" aria-expanded="false"> Services <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </button>
+              <div class="nav__menu">
+                <div class="nav__menu-inner">
+                  <a href="droit_de_la_famille.html"> Family law </a>
+                  <a href="droit_social.html"> Social law </a>
+                  <a href="../droit_civil.html"> Civil law </a>
+                  <a href="../Contentieux_administratif.html"> Administrative litigation </a>
+                  <a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a>
+                  <a href="../droit_commercial.html"> Commercial law </a>
+                </div>
+              </div>
+            </div>
+
+            
+            <a href="contact.html"> Contact us </a>
+          </nav>
+
+          <div class="nav__actions">
+            <div class="lang" id="lang">
+              <button type="button" class="lang__trigger" aria-expanded="false" aria-controls="langMenu" aria-label="Choose language">
+                <span class="lang__current"> EN </span>
+                <svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6"></path>
+                </svg>
+              </button>
+              <ul class="lang__menu" id="langMenu" hidden="">
+                <li><a href="/droit_social.html" lang="fr" hreflang="fr" data-lang="fr">Français</a></li>
+                <li><a href="/en/droit_social.html" lang="en" hreflang="en" data-lang="en">English</a></li>
+                <li><a href="/ar/droit_social.html" lang="ar" hreflang="ar" data-lang="ar" dir="rtl">العربية</a></li>
+                
+              </ul>
+            </div>
+          
+            <a href="https://wa.me/212648851604" class="nav__cta" target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp"> Let's talk <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17 17 7M8 7h9v9"></path>
+  </svg>
+</a>
+          
+            <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+              <span></span><span></span><span></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div class="nav__mobile" id="mobileMenu">
+          <a href="/"> Home </a>
+          <a href="about.html"> About </a>
+          <div class="m-services">
+            <button class="m-services__btn" id="mServicesBtn" aria-expanded="false"> Services <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <div class="m-services__list">
+              <div>
+                <a href="droit_de_la_famille.html"> Family law </a>
+                  <a href="droit_social.html"> Social law </a>
+                  <a href="../droit_civil.html"> Civil law </a>
+                  <a href="../Contentieux_administratif.html"> Administrative litigation </a>
+                  <a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a>
+                  <a href="../droit_commercial.html"> Commercial law </a>
+              </div>
+            </div>
+          </div>
+          <a href="contact.html"> Contact us </a>
+
+        </div>
+      </div>
+    </header>
+
+  <!-- 1. Hero -->
+  <section class="sf sf-hero" style="background-image: url('assets/image/social_law_bg.png');">
+    <div class="sf-wrap">
+      <div class="sf-hero-text sf-reveal">
+        <p class="sf-crumb"><a href="#"> Home </a> / <a href="#"> Services </a> / Social law </p>
+        <h1> Social law </h1>
+        <p class="sf-lead"> Rigorous support for employees and employers, in compliance with the Moroccan Labour Code. </p>
+        <a class="sf-btn" href="#"> Book an appointment </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. À vos côtés -->
+  <section class="sf sf-about">
+    <div class="sf-wrap sf-columns">
+      <div class="sf-main sf-reveal">
+        <h2> By your side in <em> your employment relationships. </em></h2>
+        <p> Whether you are an employee or an employer, we advise and represent you in your work-related disputes, from conciliation before the labour inspector to proceedings before the court, based on Law No. 65-99 on the Labour Code. </p>
+        <!-- Replace with your photo -->
+        <img class="sf-photo" src="../assets/image/social_law_discuss.png" alt="Support in social law in Morocco">
+      </div>
+      <aside class="sf-aside sf-reveal">
+        <h2> Our other services </h2>
+        <a href="droit_de_la_famille.html"> Family law </a>
+        <a href="../droit_civil.html"> Civil law </a>
+        <a href="../contentieux_administratif.html"> Administrative litigation </a>
+        <a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a>
+        <a href="../droit_commercial.html"> Commercial law </a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 3. Nos interventions -->
+  <section class="sf sf-services">
+    <div class="sf-wrap">
+      <h2 class="sf-reveal"> Our areas of <em> intervention </em></h2>
+      <div class="sf-grid">
+      <article class="sf-card sf-reveal">
+        <h3> Dismissal </h3>
+        <p> Challenging unfair dismissal, compliance with procedure and claims for damages. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Employment contract </h3>
+        <p> Drafting and analysing contracts, probation periods, permanent and fixed-term contracts. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Wages and compensation </h3>
+        <p> Recovery of unpaid wages, paid leave, notice periods and severance pay. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Work accidents </h3>
+        <p> Reporting, compensation and follow-up of work accidents and occupational diseases. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Social security </h3>
+        <p> Disputes concerning CNSS registration, declarations and benefits. </p>
+      </article>
+      <article class="sf-card sf-reveal">
+        <h3> Advice for employers </h3>
+        <p> Internal regulations, disciplinary procedures and conflict prevention. </p>
+      </article>
+      </div>
+    </div>
+  </section>
+
+    <!-- process section -->
+
+    <section class="process" id="deroulement">
+      <div class="process__inner">
+        <p class="process__eyebrow"> How it works </p>
+        <h2 class="process__title"> Four steps, fully transparent </h2>
+
+        <ol class="process__steps">
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">1</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> Contact </h3>
+            <p class="step__text"> A call or WhatsApp message to briefly explain your employment situation and arrange an appointment. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">2</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> Consultation </h3>
+            <p class="step__text"> At the office: review of the contract, payslips and letters, possible solutions and a clear explanation of fees. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">3</span>
+              <span class="step__line" aria-hidden="true"></span>
+            </div>
+            <h3 class="step__title"> Proceedings </h3>
+            <p class="step__text"> Conciliation before the labour inspector, then, if no agreement is reached, referral to the competent court. </p>
+          </li>
+
+          <li class="step">
+            <div class="step__head">
+              <span class="step__num">4</span>
+            </div>
+            <h3 class="step__title"> Follow-up </h3>
+            <p class="step__text"> We keep you informed of your case through to judgment and its enforcement. </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- faq -->
+
+    <section class="lw-faq" id="faq" aria-labelledby="lw-faq-title">
+  <div class="lw-faq__inner">
+    <div class="lw-faq__left">
+      <span class="lw-faq__label"> FAQ. </span>
+      <h2 class="lw-faq__title" id="lw-faq-title"> Frequently asked questions </h2>
+      <p class="lw-faq__sub"> Have another question? Please contact our team. </p>
+      <a class="lw-faq__cta" href="#contact"> Contact our team </a>
+    </div>
+
+    <ul class="lw-faq__list">
+      <li class="lw-faq__item is-open">
+        <button class="lw-faq__q" type="button" aria-expanded="true" aria-controls="lw-faq-a1" id="lw-faq-q1">
+          <span> What are the firm's opening hours? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a1" role="region" aria-labelledby="lw-faq-q1">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> The firm receives clients Monday to Friday, from 9:00 to 16:30. We recommend calling 06 48 85 16 04 or writing on WhatsApp to arrange an appointment. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a2" id="lw-faq-q2">
+          <span> Where is the firm located? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a2" role="region" aria-labelledby="lw-faq-q2">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> Résidence Yasmine, Block A, ground floor, No. 6, at the corner of Boulevard Al Moukaouama and Boulevard Al Qadi Ayad, in Agadir. The map is at the bottom of this page. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a3" id="lw-faq-q3">
+          <span> What types of cases do you handle? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a3" role="region" aria-labelledby="lw-faq-q3">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> The firm mainly handles family law, employment law, real estate law, business law and criminal law. Contact us to describe your situation and we will tell you whether we can assist you. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a4" id="lw-faq-q4">
+          <span> How long does a divorce procedure take? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a4" role="region" aria-labelledby="lw-faq-q4">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> It depends on the type of divorce, whether children are involved and the reconciliation attempts required by the court. During the consultation, we explain the procedure that applies to your situation and the expected timeframes. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a5" id="lw-faq-q5">
+          <span> I have been dismissed: what should I do? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a5" role="region" aria-labelledby="lw-faq-q5">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> Keep all your documents (contract, payslips, employment certificate, letters) and contact the firm quickly, as some deadlines are short. We will examine whether the dismissal was abusive and what compensation is due. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a6" id="lw-faq-q6">
+          <span> What should I bring to the first appointment? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a6" role="region" aria-labelledby="lw-faq-q6">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> Your national ID card and all documents related to the case: contracts, previous judgments, deeds, letters or certificates. We will review together what is missing. </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="lw-faq__item">
+        <button class="lw-faq__q" type="button" aria-expanded="false" aria-controls="lw-faq-a7" id="lw-faq-q7">
+          <span> How are fees determined? </span>
+          <svg class="lw-faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="m6 9 6 6 6-6"></path>
+          </svg>
+        </button>
+        <div class="lw-faq__panel" id="lw-faq-a7" role="region" aria-labelledby="lw-faq-q7">
+          <div class="lw-faq__panel-inner">
+            <p class="lw-faq__a"> According to the nature and complexity of the case. They are agreed clearly before any step is taken, in accordance with the rules of the legal profession. </p>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+    <!-- cta -->
+    <section class="lw-cta" id="cta" aria-labelledby="lw-cta-title">
+  <div class="lw-cta__box">
+    <h2 class="lw-cta__title" id="lw-cta-title"> Facing legal difficulties? We are here to help </h2>
+    <p class="lw-cta__text"> From complex disputes to everyday legal matters, trust us to support you. </p>
+    <a class="lw-cta__btn" href="#contact"> Get started </a>
+  </div>
+</section>
+
+    <!-- footer -->
+    <footer class="lw-foot" id="footer">
+      <div class="lw-foot__inner">
+        <div class="lw-foot__top">
+          <div class="lw-foot__brand-col">
+            <div class="lw-foot__brand">
+              <img src="../assets/logo/Souadbenrahi_vertical.svg" alt="">
+            </div>
+            <!-- <p class="lw-foot__about">
+              A law firm dedicated to providing exceptional legal services
+              across a wide range of practice areas.
+            </p> -->
+          </div>
+
+          <nav aria-label="Explore">
+            <h3 class="lw-foot__heading"> Explore </h3>
+            <ul class="lw-foot__list">
+              <li><a href="./"> Home </a></li>
+              <li><a href="about.html"> About </a></li>
+              <li><a href="contact.html"> Contact us </a></li>
+              <!-- <li><a href="#case-studies">Case Studies</a></li>
+              <li><a href="#attorneys">Our Attorneys</a></li> -->
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </nav>
+
+          <nav aria-label="Services">
+            <h3 class="lw-foot__heading"> Services </h3>
+            <ul class="lw-foot__list">
+              <li><a href="droit_de_la_famille.html"> Family law </a></li>
+              <li><a href="droit_social.html"> Social law </a></li>
+              <li><a href="../droit_civil.html"> Civil law </a></li>
+              <li><a href="../Contentieux_administratif.html"> Administrative litigation </a></li>
+              <li><a href="../les_affaires_correctionnelles.html"> Criminal misdemeanor cases </a></li>
+              <li><a href="../droit_commercial.html"> Commercial law </a></li>
+            </ul>
+          </nav>
+
+          <div>
+            <h3 class="lw-foot__heading"> Contact </h3>
+            <ul class="lw-foot__list">
+              <li> Corner of Al Moukaouama and Al Qadi Ayad boulevards, Résidence Yasmine, Block A, ground floor, No. 6, Agadir </li>
+              <li><a href="tel:+000000000000">+212 6 48 85 16 04</a></li>
+              <li>
+                <a href="mailto:hello@yourfirm.com">hello@yourfirm.com</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lw-foot__bottom">
+          <p class="lw-foot__copy"> © 2026 Souad Benrahi. All rights reserved. </p>
+          <ul class="lw-foot__social">
+            <li>
+              <a href="#" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                  <path d="M8 10v6M8 7.5v.01M12 16v-6M12 12.5c0-1.5 1-2.5 2.5-2.5S17 11 17 12.5V16"></path>
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+                  <path d="M4 4l16 16M20 4 4 20"></path>
+                </svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../scripts/navbar.js"></script>
+    <script src="../scripts/index.js"></script>
+    <script src="../scripts/faq.js"></script>
+    <script src="../scripts/steps.js"></script>
+    <script src="../scripts/metrics.js"></script>
+
+    <script>
+        // Fade sections and cards in as they scroll into view
+const items = document.querySelectorAll('.sf-reveal');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if ('IntersectionObserver' in window && !reduceMotion) {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.remove('is-hidden');
+      observer.unobserve(entry.target);
+    });
+  }, { threshold: 0.15 });
+
+  items.forEach((item) => {
+    item.classList.add('is-hidden');
+    observer.observe(item);
+  });
+}
+
+    </script>
+  
+
+</body></html>
